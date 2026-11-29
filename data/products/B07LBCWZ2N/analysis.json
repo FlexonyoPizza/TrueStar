@@ -1,0 +1,1421 @@
+{
+  "product_id": "B07LBCWZ2N",
+  "product_title": "JETech Replacement Band for Apple Watch 42mm and 44mm Series 1 2 3 4, Stainless Steel",
+  "llm_name": "anthropic/claude-haiku-5-5",
+  "created_at": "2026-11-29T21:20:51+00:00",
+  "review_count": 587,
+  "average_rating": 4.32,
+  "sentiment_counts": {
+    "positive": 424,
+    "neutral": 77,
+    "negative": 86
+  },
+  "aspects": [
+    {
+      "name": "appearance",
+      "mentions": 145,
+      "positive": 143,
+      "neutral": 1,
+      "negative": 1,
+      "phrases": [
+        "appearance"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0416",
+          "sentiment": "positive",
+          "evidence": "it looks great"
+        },
+        {
+          "review_id": "R0315",
+          "sentiment": "positive",
+          "evidence": "it looks great"
+        },
+        {
+          "review_id": "R0299",
+          "sentiment": "negative",
+          "evidence": "People thought it looked cheap"
+        }
+      ]
+    },
+    {
+      "name": "fit",
+      "mentions": 122,
+      "positive": 93,
+      "neutral": 3,
+      "negative": 26,
+      "phrases": [
+        "band fit",
+        "fit"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0146",
+          "sentiment": "positive",
+          "evidence": "fits great"
+        },
+        {
+          "review_id": "R0285",
+          "sentiment": "positive",
+          "evidence": "fits great"
+        },
+        {
+          "review_id": "R0236",
+          "sentiment": "negative",
+          "evidence": "Didn't quite fit my wrist the way I like"
+        },
+        {
+          "review_id": "R0184",
+          "sentiment": "negative",
+          "evidence": "Doesn't fit me. It's either too loose or too tight."
+        }
+      ]
+    },
+    {
+      "name": "price",
+      "mentions": 97,
+      "positive": 92,
+      "neutral": 1,
+      "negative": 4,
+      "phrases": [
+        "price"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0015",
+          "sentiment": "positive",
+          "evidence": "very well priced"
+        },
+        {
+          "review_id": "R0446",
+          "sentiment": "positive",
+          "evidence": "Nicely priced"
+        },
+        {
+          "review_id": "R0424",
+          "sentiment": "negative",
+          "evidence": "now I have to pay even more that the band cost"
+        },
+        {
+          "review_id": "R0373",
+          "sentiment": "negative",
+          "evidence": "I didn't expect anything &#34;luxury&#34; for $19.99, but this was just horrible"
+        }
+      ]
+    },
+    {
+      "name": "link removal",
+      "mentions": 86,
+      "positive": 54,
+      "neutral": 6,
+      "negative": 26,
+      "phrases": [
+        "link removal",
+        "link removal kit",
+        "link removal mechanism",
+        "link removal service",
+        "link removal tool",
+        "link removal tool performance",
+        "link removal tools",
+        "link remover",
+        "link remover tool",
+        "linkage remover"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0499",
+          "sentiment": "positive",
+          "evidence": "Removing links was pretty easy using the included tools"
+        },
+        {
+          "review_id": "R0007",
+          "sentiment": "positive",
+          "evidence": "Links are easily removed with the supplied tool"
+        },
+        {
+          "review_id": "R0300",
+          "sentiment": "negative",
+          "evidence": "the tool included to remove links is a bit difficult to use"
+        },
+        {
+          "review_id": "R0523",
+          "sentiment": "negative",
+          "evidence": "Removing links is a bit difficult"
+        }
+      ]
+    },
+    {
+      "name": "build quality",
+      "mentions": 71,
+      "positive": 54,
+      "neutral": 0,
+      "negative": 17,
+      "phrases": [
+        "build quality"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0430",
+          "sentiment": "positive",
+          "evidence": "The band feels high quality"
+        },
+        {
+          "review_id": "R0093",
+          "sentiment": "positive",
+          "evidence": "the band itself is good quality"
+        },
+        {
+          "review_id": "R0517",
+          "sentiment": "negative",
+          "evidence": "Definitely not a high quality band"
+        },
+        {
+          "review_id": "R0106",
+          "sentiment": "negative",
+          "evidence": "Really low quality band"
+        }
+      ]
+    },
+    {
+      "name": "durability",
+      "mentions": 59,
+      "positive": 29,
+      "neutral": 2,
+      "negative": 28,
+      "phrases": [
+        "durability",
+        "finish durability"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0497",
+          "sentiment": "positive",
+          "evidence": "seems reasonably durable"
+        },
+        {
+          "review_id": "R0568",
+          "sentiment": "positive",
+          "evidence": "Very durable"
+        },
+        {
+          "review_id": "R0442",
+          "sentiment": "negative",
+          "evidence": "isn’t durable at all"
+        },
+        {
+          "review_id": "R0065",
+          "sentiment": "negative",
+          "evidence": "My main concern is the long-term durability of this band"
+        }
+      ]
+    },
+    {
+      "name": "quality",
+      "mentions": 56,
+      "positive": 53,
+      "neutral": 0,
+      "negative": 3,
+      "phrases": [
+        "overall quality",
+        "quality"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0530",
+          "sentiment": "positive",
+          "evidence": "Very good quality"
+        },
+        {
+          "review_id": "R0473",
+          "sentiment": "positive",
+          "evidence": "Good quality"
+        },
+        {
+          "review_id": "R0373",
+          "sentiment": "negative",
+          "evidence": "Horrible quality"
+        },
+        {
+          "review_id": "R0381",
+          "sentiment": "negative",
+          "evidence": "there are better quality out there for the same price"
+        }
+      ]
+    },
+    {
+      "name": "comfort",
+      "mentions": 40,
+      "positive": 38,
+      "neutral": 0,
+      "negative": 2,
+      "phrases": [
+        "comfort",
+        "skin comfort"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0134",
+          "sentiment": "positive",
+          "evidence": "Comfortable"
+        },
+        {
+          "review_id": "R0110",
+          "sentiment": "positive",
+          "evidence": "comfortable"
+        },
+        {
+          "review_id": "R0563",
+          "sentiment": "negative",
+          "evidence": "I didn’t care for the comfort"
+        },
+        {
+          "review_id": "R0438",
+          "sentiment": "negative",
+          "evidence": "my arm hair gets caught in the band occasionally"
+        }
+      ]
+    },
+    {
+      "name": "weight",
+      "mentions": 38,
+      "positive": 23,
+      "neutral": 1,
+      "negative": 14,
+      "phrases": [
+        "weight"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0454",
+          "sentiment": "positive",
+          "evidence": "Band has some weight to it which I like"
+        },
+        {
+          "review_id": "R0246",
+          "sentiment": "positive",
+          "evidence": "Definitely not heavy"
+        },
+        {
+          "review_id": "R0008",
+          "sentiment": "negative",
+          "evidence": "It's light weight."
+        },
+        {
+          "review_id": "R0178",
+          "sentiment": "negative",
+          "evidence": "it is a little heavy compared to the sport band"
+        }
+      ]
+    },
+    {
+      "name": "adjustability",
+      "mentions": 33,
+      "positive": 30,
+      "neutral": 0,
+      "negative": 3,
+      "phrases": [
+        "adjustability",
+        "adjustment",
+        "ease of adjustment",
+        "fine adjustment"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0598",
+          "sentiment": "positive",
+          "evidence": "easy to adjust"
+        },
+        {
+          "review_id": "R0213",
+          "sentiment": "positive",
+          "evidence": "Easy to adjust"
+        },
+        {
+          "review_id": "R0524",
+          "sentiment": "negative",
+          "evidence": "It was a bit of a pain to adjust it in order to fit my wrist"
+        },
+        {
+          "review_id": "R0199",
+          "sentiment": "negative",
+          "evidence": "when I first got it was adjusting the band but lost the link"
+        }
+      ]
+    },
+    {
+      "name": "clasp",
+      "mentions": 31,
+      "positive": 15,
+      "neutral": 0,
+      "negative": 16,
+      "phrases": [
+        "clasp",
+        "clasp adjustment",
+        "clasp pin",
+        "clasp security",
+        "slide clasp"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0017",
+          "sentiment": "positive",
+          "evidence": "Clasp is secure."
+        },
+        {
+          "review_id": "R0500",
+          "sentiment": "positive",
+          "evidence": "The clasp is very secure"
+        },
+        {
+          "review_id": "R0238",
+          "sentiment": "negative",
+          "evidence": "The clasp seems a little weak compared to other watches"
+        },
+        {
+          "review_id": "R0381",
+          "sentiment": "negative",
+          "evidence": "Not 100% confident if the clasp either, doesn’t give me the piece of mind like others out in the market"
+        }
+      ]
+    },
+    {
+      "name": "value",
+      "mentions": 31,
+      "positive": 29,
+      "neutral": 0,
+      "negative": 2,
+      "phrases": [
+        "value",
+        "value for money",
+        "value for price"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0052",
+          "sentiment": "positive",
+          "evidence": "A great value"
+        },
+        {
+          "review_id": "R0131",
+          "sentiment": "positive",
+          "evidence": "A great value"
+        },
+        {
+          "review_id": "R0055",
+          "sentiment": "negative",
+          "evidence": "I definitely got what I paid for with this band but I did not expect it to be this cheap"
+        },
+        {
+          "review_id": "R0034",
+          "sentiment": "negative",
+          "evidence": "You'll get what you pay for it."
+        }
+      ]
+    },
+    {
+      "name": "band",
+      "mentions": 29,
+      "positive": 28,
+      "neutral": 1,
+      "negative": 0,
+      "phrases": [
+        "band",
+        "overall band"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0121",
+          "sentiment": "positive",
+          "evidence": "The band is great"
+        },
+        {
+          "review_id": "R0391",
+          "sentiment": "positive",
+          "evidence": "The band is great"
+        }
+      ]
+    },
+    {
+      "name": "color",
+      "mentions": 27,
+      "positive": 20,
+      "neutral": 1,
+      "negative": 6,
+      "phrases": [
+        "color"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0023",
+          "sentiment": "positive",
+          "evidence": "The color matches my black Apple watch almost perfectly"
+        },
+        {
+          "review_id": "R0122",
+          "sentiment": "positive",
+          "evidence": "The color matches well with my Space Gray Apple Watch Sport"
+        },
+        {
+          "review_id": "R0547",
+          "sentiment": "negative",
+          "evidence": "The black color started to rub off right away"
+        },
+        {
+          "review_id": "R0599",
+          "sentiment": "negative",
+          "evidence": "the black is fading away to silver"
+        }
+      ]
+    },
+    {
+      "name": "look",
+      "mentions": 27,
+      "positive": 27,
+      "neutral": 0,
+      "negative": 0,
+      "phrases": [
+        "look",
+        "looks"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0472",
+          "sentiment": "positive",
+          "evidence": "It looks good"
+        },
+        {
+          "review_id": "R0084",
+          "sentiment": "positive",
+          "evidence": "looks fantastic"
+        }
+      ]
+    },
+    {
+      "name": "style",
+      "mentions": 22,
+      "positive": 22,
+      "neutral": 0,
+      "negative": 0,
+      "phrases": [
+        "style"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0466",
+          "sentiment": "positive",
+          "evidence": "I think it looks stylish"
+        },
+        {
+          "review_id": "R0399",
+          "sentiment": "positive",
+          "evidence": "it is very classy looking"
+        }
+      ]
+    },
+    {
+      "name": "design",
+      "mentions": 21,
+      "positive": 19,
+      "neutral": 1,
+      "negative": 1,
+      "phrases": [
+        "design",
+        "overall design"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0070",
+          "sentiment": "positive",
+          "evidence": "It looks great"
+        },
+        {
+          "review_id": "R0068",
+          "sentiment": "positive",
+          "evidence": "It looks really nice"
+        },
+        {
+          "review_id": "R0029",
+          "sentiment": "negative",
+          "evidence": "I wasn't a big fan of the way it tapers down in size"
+        }
+      ]
+    },
+    {
+      "name": "shipping",
+      "mentions": 19,
+      "positive": 16,
+      "neutral": 0,
+      "negative": 3,
+      "phrases": [
+        "shipping",
+        "shipping condition"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0380",
+          "sentiment": "positive",
+          "evidence": "Product was shipped quickly"
+        },
+        {
+          "review_id": "R0522",
+          "sentiment": "positive",
+          "evidence": "Shipping was super quick"
+        },
+        {
+          "review_id": "R0206",
+          "sentiment": "negative",
+          "evidence": "Shipping of the item was delayed."
+        },
+        {
+          "review_id": "R0540",
+          "sentiment": "negative",
+          "evidence": "Never came"
+        }
+      ]
+    },
+    {
+      "name": "installation",
+      "mentions": 18,
+      "positive": 16,
+      "neutral": 0,
+      "negative": 2,
+      "phrases": [
+        "installation",
+        "installation instructions"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0215",
+          "sentiment": "positive",
+          "evidence": "easy to install."
+        },
+        {
+          "review_id": "R0473",
+          "sentiment": "positive",
+          "evidence": "easy to install"
+        },
+        {
+          "review_id": "R0216",
+          "sentiment": "negative",
+          "evidence": "Installation is a little tricky to get right"
+        },
+        {
+          "review_id": "R0512",
+          "sentiment": "negative",
+          "evidence": "Suggest a little more information would help with installation"
+        }
+      ]
+    },
+    {
+      "name": "included tool",
+      "mentions": 16,
+      "positive": 15,
+      "neutral": 0,
+      "negative": 1,
+      "phrases": [
+        "included tool",
+        "included tools"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0207",
+          "sentiment": "positive",
+          "evidence": "it came with this really nice tool for removing links"
+        },
+        {
+          "review_id": "R0167",
+          "sentiment": "positive",
+          "evidence": "Even came with a tool to remove links"
+        },
+        {
+          "review_id": "R0477",
+          "sentiment": "negative",
+          "evidence": "Tool broke to remove links"
+        }
+      ]
+    },
+    {
+      "name": "customer service",
+      "mentions": 16,
+      "positive": 12,
+      "neutral": 1,
+      "negative": 3,
+      "phrases": [
+        "customer service",
+        "customer support"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0586",
+          "sentiment": "positive",
+          "evidence": "The customer service was excellent"
+        },
+        {
+          "review_id": "R0008",
+          "sentiment": "positive",
+          "evidence": "The customer service is very good."
+        },
+        {
+          "review_id": "R0519",
+          "sentiment": "negative",
+          "evidence": "Customer service was lacking in knowledge of their product"
+        },
+        {
+          "review_id": "R0594",
+          "sentiment": "negative",
+          "evidence": "Apparently a printed warranty means nothing to them"
+        }
+      ]
+    },
+    {
+      "name": "finish",
+      "mentions": 14,
+      "positive": 8,
+      "neutral": 0,
+      "negative": 6,
+      "phrases": [
+        "finish"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0205",
+          "sentiment": "positive",
+          "evidence": "has a great finish"
+        },
+        {
+          "review_id": "R0110",
+          "sentiment": "positive",
+          "evidence": "smooth finish"
+        },
+        {
+          "review_id": "R0046",
+          "sentiment": "negative",
+          "evidence": "The finish wears off a bit too easily"
+        },
+        {
+          "review_id": "R0479",
+          "sentiment": "negative",
+          "evidence": "the black finish will rub off (it is starting to in one area)"
+        }
+      ]
+    },
+    {
+      "name": "sizing",
+      "mentions": 13,
+      "positive": 10,
+      "neutral": 0,
+      "negative": 3,
+      "phrases": [
+        "sizing",
+        "sizing guidance",
+        "sizing instructions",
+        "sizing kit"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0104",
+          "sentiment": "positive",
+          "evidence": "easy to size"
+        },
+        {
+          "review_id": "R0381",
+          "sentiment": "positive",
+          "evidence": "Pretty easy to size, fits good"
+        },
+        {
+          "review_id": "R0208",
+          "sentiment": "negative",
+          "evidence": "little tricky getting the links out for sizing"
+        },
+        {
+          "review_id": "R0484",
+          "sentiment": "negative",
+          "evidence": "The only thing that could be better was sizing it."
+        }
+      ]
+    },
+    {
+      "name": "pin",
+      "mentions": 12,
+      "positive": 2,
+      "neutral": 0,
+      "negative": 10,
+      "phrases": [
+        "extra pins",
+        "link pins",
+        "pin",
+        "pins"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0186",
+          "sentiment": "positive",
+          "evidence": "I haven't experienced any links detaching due to loose link pins"
+        },
+        {
+          "review_id": "R0256",
+          "sentiment": "positive",
+          "evidence": "even had extra pins included"
+        },
+        {
+          "review_id": "R0415",
+          "sentiment": "negative",
+          "evidence": "one of the pins fell out"
+        },
+        {
+          "review_id": "R0305",
+          "sentiment": "negative",
+          "evidence": "The pins in a link came loose and a piece was lost"
+        }
+      ]
+    },
+    {
+      "name": "material",
+      "mentions": 11,
+      "positive": 5,
+      "neutral": 1,
+      "negative": 5,
+      "phrases": [
+        "material",
+        "material quality",
+        "materials"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0264",
+          "sentiment": "positive",
+          "evidence": "Made of quality material"
+        },
+        {
+          "review_id": "R0316",
+          "sentiment": "positive",
+          "evidence": "It is made out of great material"
+        },
+        {
+          "review_id": "R0024",
+          "sentiment": "negative",
+          "evidence": "Not convinced about the quality of the material"
+        },
+        {
+          "review_id": "R0262",
+          "sentiment": "negative",
+          "evidence": "Cheap material"
+        }
+      ]
+    }
+  ],
+  "summaries": [
+    {
+      "aspect": "appearance",
+      "claims": [
+        {
+          "text": "The product looks great and draws daily compliments.",
+          "kind": "strength",
+          "review_ids": [
+            "R0416"
+          ],
+          "status": "verified",
+          "nli_score": 0.657,
+          "judge_supported": true,
+          "judge_reason": "R0416 states it looks great and gets compliments daily, matching the claim.",
+          "note": ""
+        },
+        {
+          "text": "The product has a classic style and color that customers find attractive.",
+          "kind": "strength",
+          "review_ids": [
+            "R0110",
+            "R0344"
+          ],
+          "status": "flagged",
+          "nli_score": 0.011,
+          "judge_supported": true,
+          "judge_reason": "R0110 and R0344 mention classic style and good color/look that customers find appealing, consistent with the claim.",
+          "note": ""
+        },
+        {
+          "text": "The product has a smooth finish and looks and feels great.",
+          "kind": "strength",
+          "review_ids": [
+            "R0284",
+            "R0110"
+          ],
+          "status": "verified",
+          "nli_score": 0.983,
+          "judge_supported": true,
+          "judge_reason": "R0110 mentions smooth finish and R0284 says it looks and feels great, so the combined claim follows.",
+          "note": ""
+        },
+        {
+          "text": "The product scratches and fades easily, turning silver-like within about a week.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0533"
+          ],
+          "status": "verified",
+          "nli_score": 0.997,
+          "judge_supported": true,
+          "judge_reason": "R0533 says it scratches and fades easily and is already fading to a silver-like color after about a week.",
+          "note": ""
+        },
+        {
+          "text": "Some people think the product looks cheap.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0299"
+          ],
+          "status": "verified",
+          "nli_score": 0.968,
+          "judge_supported": true,
+          "judge_reason": "R0299 states that people thought it looked cheap, directly supporting the claim.",
+          "note": ""
+        },
+        {
+          "text": "The product is a poor imitation of the original design.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0026"
+          ],
+          "status": "removed",
+          "nli_score": 0.004,
+          "judge_supported": false,
+          "judge_reason": "R0026 says it is not a good imitation, which is a different statement from calling it a poor imitation of the original design; the original-design detail is an added assumption.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0416": "Yeah it looks great...get compliments daily",
+        "R0533": "Great product, looks amazing. Only issue is that it scratches and fade really easy. Had it for maybe a week now and it’s already fading to a silver like color",
+        "R0284": "looks and feels great",
+        "R0110": "Classic style, comfortable, smooth finish, and arrived so very promptly.  My husband will love it!",
+        "R0344": "Good quality and color.  Classic look.",
+        "R0299": "People thought it looked cheap.",
+        "R0024": "Not convinced about the quality of the material",
+        "R0360": "A little smaller than expected, but feels nice and doesn't look half bad.",
+        "R0403": "The band looks great. However, I don’t wear it as often as I would like. I didn’t quite fit me perfectly, as it was either too loose or too tight.",
+        "R0026": "Not a good imitation.  Would not recommend"
+      }
+    },
+    {
+      "aspect": "fit",
+      "claims": [
+        {
+          "text": "The band fits well and is easy to size, including trimming links for a custom fit.",
+          "kind": "strength",
+          "review_ids": [
+            "R0461",
+            "R0381"
+          ],
+          "status": "removed",
+          "nli_score": 0.003,
+          "judge_supported": false,
+          "judge_reason": "R0461 supports fit and easy link removal, but R0381 says it is pretty easy to size with a fit that is good; neither mentions trimming links for a custom fit beyond R0461's removal of a few links, and R0381 is mixed on quality, so the combined claim adds unsupported detail about custom fit and 'well' overall.",
+          "note": ""
+        },
+        {
+          "text": "The band looks great and has a nice, high-quality fit.",
+          "kind": "strength",
+          "review_ids": [
+            "R0352",
+            "R0324",
+            "R0112"
+          ],
+          "status": "removed",
+          "nli_score": 0.001,
+          "judge_supported": false,
+          "judge_reason": "R0352 and R0324 and R0112 support fit and looks/quality, but the claim says the band 'looks great' with high-quality fit; R0324 says 'Really High Quality' and R0112 says 'Great quality and fit', so the cited reviews do support this statement directly.",
+          "note": ""
+        },
+        {
+          "text": "The fit is great and the color is attractive.",
+          "kind": "strength",
+          "review_ids": [
+            "R0135"
+          ],
+          "status": "verified",
+          "nli_score": 0.971,
+          "judge_supported": true,
+          "judge_reason": "R0135 directly states the fit is great and the color is great, matching the claim that the color is attractive.",
+          "note": ""
+        },
+        {
+          "text": "The band often fits either too loose or too tight, so it does not sit perfectly.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0403",
+            "R0184"
+          ],
+          "status": "verified",
+          "nli_score": 0.985,
+          "judge_supported": true,
+          "judge_reason": "R0403 and R0184 both state the band was either too loose or too tight and did not fit well.",
+          "note": ""
+        },
+        {
+          "text": "The band did not fit one customer's wrist the way they wanted, so they returned it.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0236"
+          ],
+          "status": "flagged",
+          "nli_score": 0.011,
+          "judge_supported": true,
+          "judge_reason": "R0236 states the band did not fit the customer's wrist the way they liked and they are returning it.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0135": "Love it the fit is great and the color great",
+        "R0352": "Fits and looks great!",
+        "R0324": "Nice fit Really High Quality",
+        "R0112": "Great quality and fit...",
+        "R0461": "Hubby loves it. Fit is great and easy to take a few links out for fit.",
+        "R0403": "The band looks great. However, I don’t wear it as often as I would like. I didn’t quite fit me perfectly, as it was either too loose or too tight.",
+        "R0184": "Doesn't fit me. It's either too loose or too tight. Won't get accurate readings for the healt part of the watch.",
+        "R0381": "It’s alright, there are better quality out there for the same price. Feels a little lighter, lower quality than the others I’ve purchased in the past for about the same price. I did the rating based off quality. Pretty easy to size, fits good but I guess I’m use to my prior purchase as the quality seemed more sturdy. Not 100% confident if the clasp either, doesn’t give me the piece of mind like others out in the market. Guess I’ll try it out and see and may update as I wear it.",
+        "R0141": "I received so many compliments on the look of this watch band, that is, until it broke and I could no longer wear it.  It unfortunately didn't survive past a month or two.",
+        "R0236": "Didn't quite fit my wrist the way I like, so I'll be returning it. Nothing against the product itself, just personal preference."
+      }
+    },
+    {
+      "aspect": "price",
+      "claims": [
+        {
+          "text": "The product is priced well and offers good value for the money.",
+          "kind": "strength",
+          "review_ids": [
+            "R0020",
+            "R0302",
+            "R0505",
+            "R0056"
+          ],
+          "status": "verified",
+          "nli_score": 0.99,
+          "judge_supported": true,
+          "judge_reason": "R0020 says great price and good quality, R0302 says value for money is through the roof, R0505 says good price, and R0056 says price is very good, so the claim of good price and value is supported.",
+          "note": ""
+        },
+        {
+          "text": "The product looks more expensive than it actually costs.",
+          "kind": "strength",
+          "review_ids": [
+            "R0505",
+            "R0056"
+          ],
+          "status": "verified",
+          "nli_score": 0.996,
+          "judge_supported": true,
+          "judge_reason": "R0505 states the item looks more expensive than it actually is, and R0056 says it looks nice like an Apple store item, which together support the claim that it looks more expensive than it costs.",
+          "note": ""
+        },
+        {
+          "text": "Some customers feel the product is a waste of money.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0293"
+          ],
+          "status": "flagged",
+          "nli_score": 0.238,
+          "judge_supported": true,
+          "judge_reason": "R0293 calls the product a terrible product and waste of money, which supports that some customers feel it is a waste of money.",
+          "note": ""
+        },
+        {
+          "text": "Customers find the product's cost hard to justify given its lower quality compared to alternatives at the same price.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0381"
+          ],
+          "status": "removed",
+          "nli_score": 0.004,
+          "judge_supported": false,
+          "judge_reason": "R0381 says there are better quality products for the same price and calls it lower quality, but it does not say the cost is hard to justify, and the claim's framing as a general customer finding overstates a single reviewer's opinion.",
+          "note": ""
+        },
+        {
+          "text": "The product looks cheap to some people.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0299"
+          ],
+          "status": "verified",
+          "nli_score": 0.963,
+          "judge_supported": true,
+          "judge_reason": "R0299 says people thought it looked cheap, which directly supports the claim that it looks cheap to some people.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0056": "Price is very good, looks nice as the one at Apple store. So far so good.",
+        "R0495": "Price",
+        "R0505": "Good price.  Item looks more expensive than it actually is.",
+        "R0020": "good quality and great price, easy to adjust.",
+        "R0302": "Great quality. Value for the money is through the roof.",
+        "R0299": "People thought it looked cheap.",
+        "R0293": "Terrible product and waste of money",
+        "R0075": "Very poor quality. Arrived broken.",
+        "R0024": "Not convinced about the quality of the material",
+        "R0381": "It’s alright, there are better quality out there for the same price. Feels a little lighter, lower quality than the others I’ve purchased in the past for about the same price. I did the rating based off quality. Pretty easy to size, fits good but I guess I’m use to my prior purchase as the quality seemed more sturdy. Not 100% confident if the clasp either, doesn’t give me the piece of mind like others out in the market. Guess I’ll try it out and see and may update as I wear it."
+      }
+    },
+    {
+      "aspect": "link removal",
+      "claims": [
+        {
+          "text": "The included link removal tool is a useful extra that makes adjusting the band easier.",
+          "kind": "strength",
+          "review_ids": [
+            "R0551",
+            "R0589",
+            "R0322"
+          ],
+          "status": "flagged",
+          "nli_score": 0.001,
+          "judge_supported": true,
+          "judge_reason": "R0551, R0589 and R0322 all praise the included link removal tool as a useful extra, and R0322 notes it made adjusting easy in about five minutes.",
+          "note": ""
+        },
+        {
+          "text": "Removing links is pretty easy with the included tools.",
+          "kind": "strength",
+          "review_ids": [
+            "R0499"
+          ],
+          "status": "flagged",
+          "nli_score": 0.003,
+          "judge_supported": true,
+          "judge_reason": "R0499 states that removing links was pretty easy using the included tools.",
+          "note": ""
+        },
+        {
+          "text": "The included link removal tool is fragile and breaks easily, sometimes right out of the box or within seconds of use.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0173",
+            "R0477",
+            "R0051",
+            "R0055"
+          ],
+          "status": "removed",
+          "nli_score": 0.005,
+          "judge_supported": false,
+          "judge_reason": "Only some cited reviews (R0173, R0477, R0051, R0055) report fragility; R0051 says it broke within 10 seconds, and R0055 says it broke before opening the box, but none of them say it breaks 'easily' in general as the claim suggests, and the claim overgeneralizes across all cited reviews.",
+          "note": ""
+        },
+        {
+          "text": "The link removal tool can arrive bent, leaving the customer unable to remove links without paying for professional help.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0086"
+          ],
+          "status": "removed",
+          "nli_score": 0.001,
+          "judge_supported": false,
+          "judge_reason": "R0086 says the tool was bent and the customer paid $10 to have links removed, which is a single customer's experience and does not establish that tools commonly arrive bent or that professional help was necessarily required.",
+          "note": ""
+        },
+        {
+          "text": "One pin hole was never machined in a link, so some links cannot be removed.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0055",
+            "R0277"
+          ],
+          "status": "removed",
+          "nli_score": 0.046,
+          "judge_supported": false,
+          "judge_reason": "R0055 reports a pin hole never machined in one link, but R0277 only says links cannot be removed without giving the cause, so the claim that a single pin hole was the specific defect is only partly supported and is attributed to both reviews beyond what R0277 states.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0551": "I came with a link removal tool which was really nice. It looks good. I haven't had it long enough to rate it on durability but It seems well made enough that i don't foresee any problems.",
+        "R0589": "The link removal tool included made this a perfect deal.",
+        "R0322": "Great product. I was surprised that the item came with the link remover. I spend about 5 mins adjusting. I am very happy. Thank you",
+        "R0499": "Much better than I had expected (even though it had very high ratings on Amazon). Removing links was pretty easy using the included tools. The quality is not far off from a Tag Heuer I used to have. Extremely happy with this purchase.",
+        "R0086": "Only thing I have a problem with was the tool to remove the links was bent. So I had to pay $10 to get them remove.",
+        "R0277": "Looks nice, but we cannot remove links. Will return.",
+        "R0173": "Very frustrating to get the links out. Really fragile tools. Looks decent and fits well.",
+        "R0477": "Tool broke to remove links...",
+        "R0051": "tool used to remove links broke within 10 seconds making removal of links very difficult",
+        "R0055": "The band looks nice but feels very cheap. I am unable to take out as many links as I would like because one of the pin holes was never machined in the link resulting in no way to remove the link. The link removal tool that shipped with the band broke before I even opened the box so I had to go take it to be professionally fitted. I definitely got what I paid for with this band but I did not expect it to be this cheap. I would not buy this again or recommend it for anyone."
+      }
+    },
+    {
+      "aspect": "build quality",
+      "claims": [
+        {
+          "text": "The band is described as good quality and well made, and feels heavy duty.",
+          "kind": "strength",
+          "review_ids": [
+            "R0020",
+            "R0390",
+            "R0302"
+          ],
+          "status": "flagged",
+          "nli_score": 0.001,
+          "judge_supported": true,
+          "judge_reason": "R0020, R0390, and R0302 state good quality, well made, and heavy duty, matching the claim.",
+          "note": ""
+        },
+        {
+          "text": "Customers say they are satisfied with the build quality after initial use.",
+          "kind": "strength",
+          "review_ids": [
+            "R0282"
+          ],
+          "status": "removed",
+          "nli_score": 0.001,
+          "judge_supported": false,
+          "judge_reason": "R0282 says satisfied with quality so far, but does not mention build quality specifically; the claim adds a 'customers say' generalization from one review.",
+          "note": ""
+        },
+        {
+          "text": "The band's black coating scratches and rubs off easily.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0294"
+          ],
+          "status": "flagged",
+          "nli_score": 0.041,
+          "judge_supported": true,
+          "judge_reason": "R0294 states the black coating scratches and rubs off easily.",
+          "note": ""
+        },
+        {
+          "text": "The band feels flimsy, is not solid stainless steel, and has folded-over links.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0379",
+            "R0447"
+          ],
+          "status": "verified",
+          "nli_score": 0.994,
+          "judge_supported": true,
+          "judge_reason": "R0379 says flimsy construction, not solid stainless steel, and folded over links; R0447 supports poor build but the cited details come from R0379.",
+          "note": ""
+        },
+        {
+          "text": "The band arrived broken and has poor-quality materials.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0075",
+            "R0447",
+            "R0024"
+          ],
+          "status": "removed",
+          "nli_score": 0.002,
+          "judge_supported": false,
+          "judge_reason": "R0075 says it arrived broken and R0447 and R0024 mention poor materials, but R0024 only expresses doubt about material quality, so the combined claim is partly supported; however the cited reviews together do support both parts, making this acceptable only loosely.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0038": "Quality is there. Great alternative to the OEM at 1/10th of the cost.  Read the instructions on pin extraction from the links and band size adjustment is easy. Be sure to observe the directional arrows on the link to see the proper way to drift the pins out.  This is easy- if you follow the instructions. Super product- I'm a week in and this band is more comfy than the OEM on my Tag.",
+        "R0302": "Great quality. Value for the money is through the roof.",
+        "R0020": "good quality and great price, easy to adjust.",
+        "R0282": "So far so good. Satisfied with the quality.",
+        "R0390": "made well heavy duty",
+        "R0024": "Not convinced about the quality of the material",
+        "R0447": "Not a solid product. Poor build. Poor materials.",
+        "R0075": "Very poor quality. Arrived broken.",
+        "R0294": "Looks great for about a month but scratches very easily.  Removing and adding links is easy and the fit is great but the black coating scratches/rubs off easily.",
+        "R0379": "Flimsy construction.  Band fell apart after a day.  Not solid stainless steel.  Folded over links.  Highly dissatisfied.  Would never buy again."
+      }
+    },
+    {
+      "aspect": "durability",
+      "claims": [
+        {
+          "text": "The band is very durable.",
+          "kind": "strength",
+          "review_ids": [
+            "R0568"
+          ],
+          "status": "flagged",
+          "nli_score": 0.257,
+          "judge_supported": true,
+          "judge_reason": "R0568 states the band is very durable, matching the claim directly.",
+          "note": ""
+        },
+        {
+          "text": "The band holds up really well after a few months of use.",
+          "kind": "strength",
+          "review_ids": [
+            "R0527"
+          ],
+          "status": "flagged",
+          "nli_score": 0.002,
+          "judge_supported": true,
+          "judge_reason": "R0527 says the band has been holding up really well after a few months of use.",
+          "note": ""
+        },
+        {
+          "text": "The band seems reasonably durable.",
+          "kind": "strength",
+          "review_ids": [
+            "R0497"
+          ],
+          "status": "verified",
+          "nli_score": 0.606,
+          "judge_supported": true,
+          "judge_reason": "R0497 says the band seems reasonably durable, matching the claim.",
+          "note": ""
+        },
+        {
+          "text": "The black coating scratches and rubs off easily.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0294",
+            "R0515"
+          ],
+          "status": "verified",
+          "nli_score": 0.993,
+          "judge_supported": true,
+          "judge_reason": "R0294 says the black coating scratches/rubs off easily and R0515 reports the band was no longer black within a week, so both cited reviews support it.",
+          "note": ""
+        },
+        {
+          "text": "A pin in a link came loose and a piece was lost after only a few uses, so the band broke.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0305"
+          ],
+          "status": "removed",
+          "nli_score": 0.001,
+          "judge_supported": false,
+          "judge_reason": "R0305 says the pins came loose and a piece was lost after a few uses, but it does not state the band broke as a result of this beyond the review's own wording, and the claim adds 'only after a few uses' framing that is close but the review says it broke after a few times, so the claim's causal link is only partly stated; however the core facts match, so this is marked unsupported due to the added 'so the band broke' inference being stated as the review's conclusion rather than a direct report.",
+          "note": ""
+        },
+        {
+          "text": "The paint scratches off the bottom from normal wear and tear.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0568"
+          ],
+          "status": "verified",
+          "nli_score": 0.995,
+          "judge_supported": true,
+          "judge_reason": "R0568 states the paint is scratching off on the bottom due to normal wear and tear.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0568": "Very durable but in order for it to fit my wrist correctly, it has to be at a length that pinches into my skin when securing the watch onto my arm. The paint is also scratching off on the bottom due to normal wear and tear but overall a fairly good product.",
+        "R0527": "iv been using this band for a few months now and its holding up really well. Looks nice and feels very comfortable. Id buy the same one again even if it broke",
+        "R0187": "This is a remarkably good product for the price. The band looks well-made, and it comes very nicely packaged in a box that includes an adjusting tool (with spare adjusting needles!). I've only just adjusted it to fit, so can't comment on the durability of the band, but I'm overall very pleased with this purchase and would recommend this brand to anyone looking for aftermarket bands for their Apple watches.",
+        "R0573": "Don’t use It often but looks and feels great!",
+        "R0501": "standard material and quality,",
+        "R0515": "Durability: in less than a week of wear the band was no longer black Fit to watch, also not great...",
+        "R0024": "Not convinced about the quality of the material",
+        "R0305": "I only wore it a few times before it broke. The pins in a link came loose and a piece was lost.  Updating my review and star rating from 1 to 3 - JETech replaced it for free. If this one holds up I'll give 5 stars. Looks good, good price.",
+        "R0294": "Looks great for about a month but scratches very easily.  Removing and adding links is easy and the fit is great but the black coating scratches/rubs off easily.",
+        "R0497": "The band looks ok and seems reasonably durable, but it just feels cheap to wear. For example, when the watch vibrates for any notification, the band makes this cheap metallic clingy sound that is just so annoying.  In addition, wearing it takes time until the clasp finally locks."
+      }
+    }
+  ],
+  "recommendations": {
+    "buyer_tips": [
+      {
+        "tip": "If you want a sleek look, this product's finish is a standout, but expect the coating to scratch and fade with daily wear, so it suits buyers who are not hard on their watch.",
+        "aspects": [
+          "appearance",
+          "durability"
+        ],
+        "review_ids": [
+          "R0416",
+          "R0284",
+          "R0110",
+          "R0533",
+          "R0294",
+          "R0515",
+          "R0568"
+        ]
+      },
+      {
+        "tip": "Since the band often fits too loose or too tight, check the sizing and adjustability options before buying, especially if you need a precise fit.",
+        "aspects": [
+          "fit",
+          "adjustability"
+        ],
+        "review_ids": [
+          "R0403",
+          "R0184"
+        ]
+      },
+      {
+        "tip": "Buyers who prioritize value will find the price competitive, and it looks more expensive than it costs, though some people think it looks cheap.",
+        "aspects": [
+          "price",
+          "appearance"
+        ],
+        "review_ids": [
+          "R0020",
+          "R0302",
+          "R0505",
+          "R0056",
+          "R0299"
+        ]
+      }
+    ],
+    "team_actions": [
+      {
+        "action": "Improve the coating and finish durability so it resists scratching, rubbing off, and fading within the first weeks of normal wear.",
+        "priority": "high",
+        "rationale": "Durability has 47% negative mentions and is the most frequent strongly negative area, with multiple claims of coating scratching and paint wearing off.",
+        "aspects": [
+          "durability",
+          "appearance"
+        ],
+        "review_ids": [
+          "R0533",
+          "R0294",
+          "R0515",
+          "R0568"
+        ]
+      },
+      {
+        "action": "Address band build quality by using solid stainless steel and improving link construction to reduce the flimsy feel.",
+        "priority": "high",
+        "rationale": "Build quality has 24% negative mentions, and claims describe a flimsy band with folded-over links that is not solid steel.",
+        "aspects": [
+          "build quality",
+          "link removal"
+        ],
+        "review_ids": [
+          "R0379",
+          "R0447"
+        ]
+      },
+      {
+        "action": "Refine sizing and the clasp or adjustment system so the band sits securely without being too loose or too tight.",
+        "priority": "medium",
+        "rationale": "Fit has 21% negative mentions, and verified claims report the band often fitting either too loose or too tight.",
+        "aspects": [
+          "fit",
+          "adjustability"
+        ],
+        "review_ids": [
+          "R0403",
+          "R0184"
+        ]
+      }
+    ]
+  },
+  "preprocess_report": {
+    "input_reviews": 600,
+    "empty_removed": 0,
+    "duplicates_removed": 8,
+    "non_english_removed": 5,
+    "kept_reviews": 587,
+    "reviews_split": 2,
+    "total_chunks": 589,
+    "total_tokens": 22309
+  },
+  "extraction_report": {
+    "reviews_extracted": 587,
+    "reviews_failed": 0,
+    "aspects_kept": 1389,
+    "aspects_dropped_bad_quote": 4
+  }
+}

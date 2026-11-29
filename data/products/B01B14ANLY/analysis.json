@@ -1,0 +1,1402 @@
+{
+  "product_id": "B01B14ANLY",
+  "product_title": "Anker PowerCore 10000 Portable Charger, 10000mAh Power Bank, Ultra-Compact Battery Pack,…",
+  "llm_name": "anthropic/claude-haiku-5-5",
+  "created_at": "2026-11-29T21:19:06+00:00",
+  "review_count": 592,
+  "average_rating": 4.63,
+  "sentiment_counts": {
+    "positive": 478,
+    "neutral": 59,
+    "negative": 55
+  },
+  "aspects": [
+    {
+      "name": "charging speed",
+      "mentions": 155,
+      "positive": 123,
+      "neutral": 3,
+      "negative": 29,
+      "phrases": [
+        "charge duration",
+        "charge rate",
+        "charge speed",
+        "charge time",
+        "charging performance",
+        "charging speed",
+        "charging time"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0152",
+          "sentiment": "positive",
+          "evidence": "Charges the phone really fast"
+        },
+        {
+          "review_id": "R0445",
+          "sentiment": "positive",
+          "evidence": "It charges fast"
+        },
+        {
+          "review_id": "R0214",
+          "sentiment": "negative",
+          "evidence": "Charges a little slow"
+        },
+        {
+          "review_id": "R0030",
+          "sentiment": "negative",
+          "evidence": "takes a while to charge"
+        }
+      ]
+    },
+    {
+      "name": "size",
+      "mentions": 141,
+      "positive": 133,
+      "neutral": 0,
+      "negative": 8,
+      "phrases": [
+        "size"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0066",
+          "sentiment": "positive",
+          "evidence": "Nice compact size"
+        },
+        {
+          "review_id": "R0215",
+          "sentiment": "positive",
+          "evidence": "Compact size"
+        },
+        {
+          "review_id": "R0102",
+          "sentiment": "negative",
+          "evidence": "This one is slightly larger than wanted for my purse"
+        },
+        {
+          "review_id": "R0338",
+          "sentiment": "negative",
+          "evidence": "kinda chunky for a pocket"
+        }
+      ]
+    },
+    {
+      "name": "battery life",
+      "mentions": 123,
+      "positive": 101,
+      "neutral": 2,
+      "negative": 20,
+      "phrases": [
+        "battery life",
+        "battery longevity"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0296",
+          "sentiment": "positive",
+          "evidence": "Holds its own charge for a long time"
+        },
+        {
+          "review_id": "R0281",
+          "sentiment": "positive",
+          "evidence": "seems to hold its own charge for several days"
+        },
+        {
+          "review_id": "R0216",
+          "sentiment": "negative",
+          "evidence": "After a few charges it no longer holds charge"
+        },
+        {
+          "review_id": "R0485",
+          "sentiment": "negative",
+          "evidence": "It charged once then it died."
+        }
+      ]
+    },
+    {
+      "name": "performance",
+      "mentions": 74,
+      "positive": 70,
+      "neutral": 4,
+      "negative": 0,
+      "phrases": [
+        "overall performance",
+        "performance"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0001",
+          "sentiment": "positive",
+          "evidence": "works great"
+        },
+        {
+          "review_id": "R0196",
+          "sentiment": "positive",
+          "evidence": "Works great"
+        }
+      ]
+    },
+    {
+      "name": "weight",
+      "mentions": 57,
+      "positive": 32,
+      "neutral": 0,
+      "negative": 25,
+      "phrases": [
+        "size and weight",
+        "weight"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0549",
+          "sentiment": "positive",
+          "evidence": "Light weight"
+        },
+        {
+          "review_id": "R0203",
+          "sentiment": "positive",
+          "evidence": "light weight"
+        },
+        {
+          "review_id": "R0003",
+          "sentiment": "negative",
+          "evidence": "It is a little heavy"
+        },
+        {
+          "review_id": "R0593",
+          "sentiment": "negative",
+          "evidence": "It is heavy"
+        }
+      ]
+    },
+    {
+      "name": "portability",
+      "mentions": 57,
+      "positive": 57,
+      "neutral": 0,
+      "negative": 0,
+      "phrases": [
+        "portability"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0359",
+          "sentiment": "positive",
+          "evidence": "Very portable"
+        },
+        {
+          "review_id": "R0502",
+          "sentiment": "positive",
+          "evidence": "convenient to carry"
+        }
+      ]
+    },
+    {
+      "name": "charging capacity",
+      "mentions": 43,
+      "positive": 39,
+      "neutral": 2,
+      "negative": 2,
+      "phrases": [
+        "charge capacity",
+        "charging capacity",
+        "phone charging capacity"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0389",
+          "sentiment": "positive",
+          "evidence": "it can charge my phone fully at least 3 times"
+        },
+        {
+          "review_id": "R0544",
+          "sentiment": "positive",
+          "evidence": "Can fully charge a phone at least three times."
+        },
+        {
+          "review_id": "R0326",
+          "sentiment": "negative",
+          "evidence": "Does not charge more than one half of a iPhone charge"
+        },
+        {
+          "review_id": "R0140",
+          "sentiment": "negative",
+          "evidence": "Only able to charge one at a time"
+        }
+      ]
+    },
+    {
+      "name": "battery capacity",
+      "mentions": 34,
+      "positive": 31,
+      "neutral": 0,
+      "negative": 3,
+      "phrases": [
+        "battery capacity",
+        "battery size"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0255",
+          "sentiment": "positive",
+          "evidence": "I can usually get 3 full battery charges out if it on my galaxy s7"
+        },
+        {
+          "review_id": "R0205",
+          "sentiment": "positive",
+          "evidence": "It charges my Galaxy S6 twice when the charger is full"
+        },
+        {
+          "review_id": "R0079",
+          "sentiment": "negative",
+          "evidence": "does not Hold a charge for long"
+        },
+        {
+          "review_id": "R0502",
+          "sentiment": "negative",
+          "evidence": "after about half a charge it slows way down.  Good for about 2 charges"
+        }
+      ]
+    },
+    {
+      "name": "reliability",
+      "mentions": 33,
+      "positive": 23,
+      "neutral": 0,
+      "negative": 10,
+      "phrases": [
+        "overall reliability",
+        "reliability"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0022",
+          "sentiment": "positive",
+          "evidence": "Very reliable"
+        },
+        {
+          "review_id": "R0068",
+          "sentiment": "positive",
+          "evidence": "very reliable"
+        },
+        {
+          "review_id": "R0564",
+          "sentiment": "negative",
+          "evidence": "taking longer and longer to charge makes it unreliable"
+        },
+        {
+          "review_id": "R0345",
+          "sentiment": "negative",
+          "evidence": "This is the second one I have had that quit working after using it only one time"
+        }
+      ]
+    },
+    {
+      "name": "price",
+      "mentions": 33,
+      "positive": 27,
+      "neutral": 0,
+      "negative": 6,
+      "phrases": [
+        "price"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0591",
+          "sentiment": "positive",
+          "evidence": "The price is great"
+        },
+        {
+          "review_id": "R0236",
+          "sentiment": "positive",
+          "evidence": "a great price"
+        },
+        {
+          "review_id": "R0046",
+          "sentiment": "negative",
+          "evidence": "Shocked by price and size of product"
+        },
+        {
+          "review_id": "R0375",
+          "sentiment": "negative",
+          "evidence": "this product carries a premium price for the capacity"
+        }
+      ]
+    },
+    {
+      "name": "durability",
+      "mentions": 30,
+      "positive": 19,
+      "neutral": 2,
+      "negative": 9,
+      "phrases": [
+        "durability"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0528",
+          "sentiment": "positive",
+          "evidence": "After 3 years of use, it's still working perfectly"
+        },
+        {
+          "review_id": "R0165",
+          "sentiment": "positive",
+          "evidence": "seems durable"
+        },
+        {
+          "review_id": "R0530",
+          "sentiment": "negative",
+          "evidence": "only lasted 6 months"
+        },
+        {
+          "review_id": "R0535",
+          "sentiment": "negative",
+          "evidence": "after two months this product is useless"
+        }
+      ]
+    },
+    {
+      "name": "customer service",
+      "mentions": 26,
+      "positive": 22,
+      "neutral": 2,
+      "negative": 2,
+      "phrases": [
+        "customer service",
+        "customer support"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0525",
+          "sentiment": "positive",
+          "evidence": "have had VERY GOOD customer service from Anker"
+        },
+        {
+          "review_id": "R0259",
+          "sentiment": "positive",
+          "evidence": "Customer service was amazing."
+        },
+        {
+          "review_id": "R0385",
+          "sentiment": "negative",
+          "evidence": "no one ever reached out to me to replace it either so horrible customer service!!!"
+        },
+        {
+          "review_id": "R0375",
+          "sentiment": "negative",
+          "evidence": "I guess I could spend 30 minutes on the phone with customer support"
+        }
+      ]
+    },
+    {
+      "name": "charging",
+      "mentions": 25,
+      "positive": 14,
+      "neutral": 0,
+      "negative": 11,
+      "phrases": [
+        "charge",
+        "charging",
+        "charging ability",
+        "charging capability",
+        "charging function",
+        "charging power",
+        "phone charging"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0361",
+          "sentiment": "positive",
+          "evidence": "it’s charging power has won me over"
+        },
+        {
+          "review_id": "R0423",
+          "sentiment": "positive",
+          "evidence": "Can charge your phone several times"
+        },
+        {
+          "review_id": "R0566",
+          "sentiment": "negative",
+          "evidence": "Stopped charging"
+        },
+        {
+          "review_id": "R0355",
+          "sentiment": "negative",
+          "evidence": "It will not charge a device while it itself is charging"
+        }
+      ]
+    },
+    {
+      "name": "build quality",
+      "mentions": 21,
+      "positive": 21,
+      "neutral": 0,
+      "negative": 0,
+      "phrases": [
+        "build quality"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0219",
+          "sentiment": "positive",
+          "evidence": "pretty good quality"
+        },
+        {
+          "review_id": "R0052",
+          "sentiment": "positive",
+          "evidence": "very high quality"
+        }
+      ]
+    },
+    {
+      "name": "product quality",
+      "mentions": 17,
+      "positive": 16,
+      "neutral": 0,
+      "negative": 1,
+      "phrases": [
+        "brand quality",
+        "overall quality",
+        "product quality",
+        "quality"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0210",
+          "sentiment": "positive",
+          "evidence": "excellent quality of product"
+        },
+        {
+          "review_id": "R0568",
+          "sentiment": "positive",
+          "evidence": "Quality product"
+        },
+        {
+          "review_id": "R0576",
+          "sentiment": "negative",
+          "evidence": "I got a lemon unfortunately"
+        }
+      ]
+    },
+    {
+      "name": "recharge time",
+      "mentions": 15,
+      "positive": 0,
+      "neutral": 2,
+      "negative": 13,
+      "phrases": [
+        "recharge performance",
+        "recharge speed",
+        "recharge time"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0142",
+          "sentiment": "negative",
+          "evidence": "It does take some time to recharge"
+        },
+        {
+          "review_id": "R0358",
+          "sentiment": "negative",
+          "evidence": "It does take a long time for it to recharge"
+        }
+      ]
+    },
+    {
+      "name": "brand",
+      "mentions": 14,
+      "positive": 12,
+      "neutral": 0,
+      "negative": 2,
+      "phrases": [
+        "brand"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0599",
+          "sentiment": "positive",
+          "evidence": "love the Anker products"
+        },
+        {
+          "review_id": "R0096",
+          "sentiment": "positive",
+          "evidence": "Great product from Anker as always"
+        },
+        {
+          "review_id": "R0355",
+          "sentiment": "negative",
+          "evidence": "I’ll probably look for a different brand or model"
+        },
+        {
+          "review_id": "R0383",
+          "sentiment": "negative",
+          "evidence": "I'm not impressed"
+        }
+      ]
+    },
+    {
+      "name": "ease of use",
+      "mentions": 13,
+      "positive": 13,
+      "neutral": 0,
+      "negative": 0,
+      "phrases": [
+        "ease of use"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0315",
+          "sentiment": "positive",
+          "evidence": "easy to use"
+        },
+        {
+          "review_id": "R0027",
+          "sentiment": "positive",
+          "evidence": "Easy to use."
+        }
+      ]
+    },
+    {
+      "name": "power",
+      "mentions": 12,
+      "positive": 11,
+      "neutral": 0,
+      "negative": 1,
+      "phrases": [
+        "power",
+        "power output"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0080",
+          "sentiment": "positive",
+          "evidence": "Small but powerful"
+        },
+        {
+          "review_id": "R0017",
+          "sentiment": "positive",
+          "evidence": "Small but powerful!"
+        },
+        {
+          "review_id": "R0113",
+          "sentiment": "negative",
+          "evidence": "won't give any power out"
+        }
+      ]
+    },
+    {
+      "name": "value",
+      "mentions": 12,
+      "positive": 10,
+      "neutral": 0,
+      "negative": 2,
+      "phrases": [
+        "value"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0435",
+          "sentiment": "positive",
+          "evidence": "great value"
+        },
+        {
+          "review_id": "R0314",
+          "sentiment": "positive",
+          "evidence": "Good value for this product."
+        },
+        {
+          "review_id": "R0580",
+          "sentiment": "negative",
+          "evidence": "Sad waste of money"
+        },
+        {
+          "review_id": "R0589",
+          "sentiment": "negative",
+          "evidence": "Waste of money."
+        }
+      ]
+    },
+    {
+      "name": "cable",
+      "mentions": 11,
+      "positive": 3,
+      "neutral": 0,
+      "negative": 8,
+      "phrases": [
+        "cable",
+        "cables",
+        "included cable",
+        "included cables"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0007",
+          "sentiment": "positive",
+          "evidence": "the cable works well"
+        },
+        {
+          "review_id": "R0597",
+          "sentiment": "positive",
+          "evidence": "All of their cables are high-quality"
+        },
+        {
+          "review_id": "R0076",
+          "sentiment": "negative",
+          "evidence": "but cable is meh"
+        },
+        {
+          "review_id": "R0093",
+          "sentiment": "negative",
+          "evidence": "the cable they sent was weak"
+        }
+      ]
+    },
+    {
+      "name": "compatibility",
+      "mentions": 11,
+      "positive": 6,
+      "neutral": 0,
+      "negative": 5,
+      "phrases": [
+        "compatibility",
+        "device compatibility"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0452",
+          "sentiment": "positive",
+          "evidence": "No issues charging tablets or iPhones"
+        },
+        {
+          "review_id": "R0426",
+          "sentiment": "positive",
+          "evidence": "charges my pixel 1 fast"
+        },
+        {
+          "review_id": "R0571",
+          "sentiment": "negative",
+          "evidence": "you CANNOT then charge an iPhone X"
+        },
+        {
+          "review_id": "R0256",
+          "sentiment": "negative",
+          "evidence": "only charges one device at a time"
+        }
+      ]
+    },
+    {
+      "name": "charger",
+      "mentions": 10,
+      "positive": 8,
+      "neutral": 0,
+      "negative": 2,
+      "phrases": [
+        "charger"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0465",
+          "sentiment": "positive",
+          "evidence": "Great charger."
+        },
+        {
+          "review_id": "R0200",
+          "sentiment": "positive",
+          "evidence": "This charger is awesome!"
+        },
+        {
+          "review_id": "R0316",
+          "sentiment": "negative",
+          "evidence": "I’d put a little bit more money towards a charger with the ability to plug in"
+        },
+        {
+          "review_id": "R0049",
+          "sentiment": "negative",
+          "evidence": "the charger no longer works now"
+        }
+      ]
+    },
+    {
+      "name": "capacity",
+      "mentions": 8,
+      "positive": 8,
+      "neutral": 0,
+      "negative": 0,
+      "phrases": [
+        "capacity",
+        "capacity labeling"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0262",
+          "sentiment": "positive",
+          "evidence": "large capacity"
+        },
+        {
+          "review_id": "R0048",
+          "sentiment": "positive",
+          "evidence": "great capacity"
+        }
+      ]
+    },
+    {
+      "name": "pouch",
+      "mentions": 8,
+      "positive": 7,
+      "neutral": 1,
+      "negative": 0,
+      "phrases": [
+        "carry pouch",
+        "carrying pouch",
+        "pouch",
+        "travel pouch"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0021",
+          "sentiment": "positive",
+          "evidence": "Comes with a really convenient net pouch"
+        },
+        {
+          "review_id": "R0384",
+          "sentiment": "positive",
+          "evidence": "Does come with a nice fabric pouch"
+        }
+      ]
+    }
+  ],
+  "summaries": [
+    {
+      "aspect": "charging speed",
+      "claims": [
+        {
+          "text": "The product charges phones and other devices very quickly.",
+          "kind": "strength",
+          "review_ids": [
+            "R0322",
+            "R0111",
+            "R0089",
+            "R0377"
+          ],
+          "status": "flagged",
+          "nli_score": 0.04,
+          "judge_supported": true,
+          "judge_reason": "Cited reviews R0322, R0111, R0089 and R0377 all describe the product charging devices very fast.",
+          "note": ""
+        },
+        {
+          "text": "The product charges reliably and fast.",
+          "kind": "strength",
+          "review_ids": [
+            "R0174"
+          ],
+          "status": "verified",
+          "nli_score": 0.987,
+          "judge_supported": true,
+          "judge_reason": "R0174 states the product charges fast and reliably.",
+          "note": ""
+        },
+        {
+          "text": "The charging speed is good for the size of the product.",
+          "kind": "strength",
+          "review_ids": [
+            "R0349"
+          ],
+          "status": "verified",
+          "nli_score": 0.956,
+          "judge_supported": true,
+          "judge_reason": "R0349 says the product has a good charging speed for its size.",
+          "note": ""
+        },
+        {
+          "text": "The product charges slowly, taking overnight to reach about 75% with a normal charger.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0399",
+            "R0600"
+          ],
+          "status": "flagged",
+          "nli_score": 0.559,
+          "judge_supported": false,
+          "judge_reason": "R0399 supports the overnight-to-75% detail but R0600 only says it does not charge fast, and the claim's specific overnight/75% detail is not in R0600.",
+          "note": ""
+        },
+        {
+          "text": "The product often fails to register that a device is plugged in and does not start charging unless the button is pressed.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0399"
+          ],
+          "status": "flagged",
+          "nli_score": 0.885,
+          "judge_supported": false,
+          "judge_reason": "R0399 says the battery registers a plugged-in device only about half the time, not 'often' with no start unless the button is pressed; it does say the button press is needed half the time, so the claim overstates the frequency and absolute requirement.",
+          "note": ""
+        },
+        {
+          "text": "Charging capability declined over time, so the product barely charges devices even after hours of charging.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0377",
+            "R0079"
+          ],
+          "status": "removed",
+          "nli_score": 0.032,
+          "judge_supported": false,
+          "judge_reason": "R0377 says capacity declined to about half, not that it barely charges, and R0079 only mentions long charge time and poor hold, not a decline over time.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0174": "Charges fast and reliably...great product",
+        "R0349": "It has a good charging speed for the size.",
+        "R0111": "Charges fast from the wall plug. Charges my Samsung Note 5 quickly.",
+        "R0153": "Charges my phone faster then ANY charger even . I did have a problem a few months later it stopped working  but I called the company  and they gave me no hassles and replaced it immediately",
+        "R0322": "This product charged my phone is like 10 mins. From 2% to 95% not even kidding. A must have for traveling!",
+        "R0600": "battery does not charge fast",
+        "R0377": "When I used it for the first couple weeks it was phenomenal, held charge for a long time and charged you phone, air pods, etc very fast. Now it barely holds half the charging capability even after charging it for hours. Buy something of better quality",
+        "R0089": "I loved this and I mean like 10 stars love it it charged super fast and holds a charge for a long time. I have become completely dependent on it. Until today when it stoped charging 😢",
+        "R0079": "pretty good so far... now long charge time and  does not Hold a charge for long bulkiness for time charging",
+        "R0399": "This product is finicky. It works, but it has some quirkiness that you have to be aware of to get the most out of it.  ***This thing takes forever to charge unless you have a speed charger*** When using the normal factory chargers out there, this will be left charging overnight and still only be about 75% full. We have some iClever rapid chargers that decrease charging time to about 5hrs, but it is ridiculous how long it takes a normal charger to fill this up.  ***You need to confirm your device is charging before walking away*** Only about half of the time will this portable battery register that you plugged a device in and start charging it. Half the time you need to press the button on the side of it to turn it on or else you will come back an hour later and find out it wasn't even charging. I have messed around with it and so far haven't been able to find out a specific reason for why it behaves this way part of the time."
+      }
+    },
+    {
+      "aspect": "size",
+      "claims": [
+        {
+          "text": "The product is a compact size that suits mobile and travel use.",
+          "kind": "strength",
+          "review_ids": [
+            "R0588",
+            "R0215",
+            "R0105"
+          ],
+          "status": "flagged",
+          "nli_score": 0.034,
+          "judge_supported": true,
+          "judge_reason": "R0588 says the small size benefits mobile use and R0215 notes compact size, and R0105 calls it fairly compact, so compact size for mobile and travel use is supported.",
+          "note": ""
+        },
+        {
+          "text": "The size and capacity are described as perfect.",
+          "kind": "strength",
+          "review_ids": [
+            "R0005",
+            "R0180"
+          ],
+          "status": "verified",
+          "nli_score": 0.993,
+          "judge_supported": true,
+          "judge_reason": "R0005 and R0180 both state the size is perfect, and R0005 also says the capacity is perfect, so the claim is directly supported.",
+          "note": ""
+        },
+        {
+          "text": "The power output is rather strong for the size.",
+          "kind": "strength",
+          "review_ids": [
+            "R0564"
+          ],
+          "status": "verified",
+          "nli_score": 0.959,
+          "judge_supported": true,
+          "judge_reason": "R0564 states the power provided for the size is rather strong, directly matching the claim.",
+          "note": ""
+        },
+        {
+          "text": "The product is bulkier and heavier than customers expected, weighing like a brick for its advertised compact size.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0520",
+            "R0105",
+            "R0079"
+          ],
+          "status": "flagged",
+          "nli_score": 0.975,
+          "judge_supported": false,
+          "judge_reason": "R0520 says it weighs like a brick and is advertised as compact, and R0079 mentions bulkiness, but neither says customers expected it to be heavier; R0105 says only a tad heavier than wanted and fairly compact, which does not support 'bulkier and heavier than expected' as stated.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0180": "perfect size. Works well",
+        "R0543": "Great product & size. Thank you",
+        "R0215": "Compact size.  Great product and high manufacturer standards.",
+        "R0005": "Perfect size and capacity. Works as expected",
+        "R0588": "The small size is a benefit for mobile use. Works as expected.",
+        "R0220": "it was bigger than i expected",
+        "R0564": "The power it provides for the size is rather strong. However, the more you use it the longer this portable battery takes to charge. I've been using it on and off for a few weeks and now it takes me 3-4 days to charge after a single use. Battery life as well as charge speed is important if a device is meant for travel (taking longer and longer to charge makes it unreliable, especially for the road.)",
+        "R0079": "pretty good so far... now long charge time and  does not Hold a charge for long bulkiness for time charging",
+        "R0105": "A tad heavier than I wanted for hiking, with that said it's fairly compact. I got plenty of charges for my droid turbo first gen. That said I left my phone on airplane mode most of my hike and shut off during the night. I got several full charges in 4 nights, and still had 2 blue lights left when I ended the hike.",
+        "R0520": "I have a lot of anker products ranging from lightning cables to surge protectors. I trust the brand but this power bank is atrocious. It’s advertised as small compact great for travel etc but it weighs like a brick. It also takes far too long to recharge and charge. I’m at a loss for words. Never thought anker would rush a product to market like this."
+      }
+    },
+    {
+      "aspect": "battery life",
+      "claims": [
+        {
+          "text": "The battery holds a charge for a long time, and it charges phones and earbuds quickly.",
+          "kind": "strength",
+          "review_ids": [
+            "R0089",
+            "R0377",
+            "R0384"
+          ],
+          "status": "flagged",
+          "nli_score": 0.003,
+          "judge_supported": true,
+          "judge_reason": "R0089, R0377, and R0384 together state it holds charge for a long time and charges phones and earbuds/AirPods quickly, though R0384 only mentions phone charging speed, which is a minor gap but the combined claim follows from the cited reviews.",
+          "note": ""
+        },
+        {
+          "text": "The battery life is very good, and it lasts through heavy daily use.",
+          "kind": "strength",
+          "review_ids": [
+            "R0314",
+            "R0253"
+          ],
+          "status": "verified",
+          "nli_score": 0.889,
+          "judge_supported": true,
+          "judge_reason": "R0314 states very good battery life and heavy use, and R0253 states fantastic battery longevity, so the claim follows directly.",
+          "note": ""
+        },
+        {
+          "text": "The battery is considered one of the best available on the market.",
+          "kind": "strength",
+          "review_ids": [
+            "R0191"
+          ],
+          "status": "verified",
+          "nli_score": 0.986,
+          "judge_supported": true,
+          "judge_reason": "R0191 says it is the greatest battery on the market, which directly supports the claim that it is considered among the best.",
+          "note": ""
+        },
+        {
+          "text": "The battery loses its charge quickly and fails to hold a charge after a few weeks of use.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0523",
+            "R0377",
+            "R0079"
+          ],
+          "status": "verified",
+          "nli_score": 0.845,
+          "judge_supported": true,
+          "judge_reason": "R0523 reports loss of charge after under two months, R0377 reports reduced capacity after a couple of weeks, and R0079 reports it does not hold a charge for long, so the claim is supported though 'after a few weeks' is a slight generalization.",
+          "note": ""
+        },
+        {
+          "text": "The battery charges slowly and takes a long time to recharge.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0079"
+          ],
+          "status": "flagged",
+          "nli_score": 0.065,
+          "judge_supported": true,
+          "judge_reason": "R0079 explicitly mentions long charge time, which directly supports the claim that it charges slowly.",
+          "note": ""
+        },
+        {
+          "text": "The battery sometimes stops charging altogether or runs out too fast to power a phone for even a short time.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0089",
+            "R0390"
+          ],
+          "status": "flagged",
+          "nli_score": 0.006,
+          "judge_supported": true,
+          "judge_reason": "R0390 says the battery ran out quickly and would not power the phone even for a short time, and R0089 reports it stopped charging, so the claim follows from the cited reviews.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0384": "Haven't had it long enough to report on battery life, but it charges my Samsung Galaxy S7 surprisingly quickly. I'm very happy with it so far, even though it is a bit heavy for travel. Does come with a nice fabric pouch for holding the battery and USB charge cable.",
+        "R0314": "I’ve bought three of these; one for myself and two for kids.  I use mine a lot and keep it in my purse.  Very good battery life.  It’s heavy duty and looks like it should last awhile.  Good value for this product.",
+        "R0431": "Its not the best battery life but its great for being so small and lightweight. Perfect for travel!",
+        "R0253": "Fantastic battery longevity. I bring it everywhere I go now.",
+        "R0191": "Greatest battery on the market. You know when the guys at the Apple store privately endorse a product that is not their own that you’ve got a great product. Not disappointed.",
+        "R0523": "At first, the battery life was good. Now, it sucks. I use it once and it’s down to two bars. I’ve had it less than two months. Very disappointed",
+        "R0079": "pretty good so far... now long charge time and  does not Hold a charge for long bulkiness for time charging",
+        "R0377": "When I used it for the first couple weeks it was phenomenal, held charge for a long time and charged you phone, air pods, etc very fast. Now it barely holds half the charging capability even after charging it for hours. Buy something of better quality",
+        "R0089": "I loved this and I mean like 10 stars love it it charged super fast and holds a charge for a long time. I have become completely dependent on it. Until today when it stoped charging 😢",
+        "R0390": "The battery ran out quickly and it's not worth the money  There would not even power the phone for a short time . I  Wish I would have saved the Box and I would have returned it"
+      }
+    },
+    {
+      "aspect": "performance",
+      "claims": [
+        {
+          "text": "The power bank charges quickly and delivers power well.",
+          "kind": "strength",
+          "review_ids": [
+            "R0406",
+            "R0517"
+          ],
+          "status": "verified",
+          "nli_score": 0.936,
+          "judge_supported": true,
+          "judge_reason": "R0406 says it charges pretty fast and R0517 praises good power delivery and quick charging, so the claim follows from the cited reviews.",
+          "note": ""
+        },
+        {
+          "text": "The power bank holds a charge for a long time.",
+          "kind": "strength",
+          "review_ids": [
+            "R0377",
+            "R0089"
+          ],
+          "status": "flagged",
+          "nli_score": 0.001,
+          "judge_supported": true,
+          "judge_reason": "R0377 and R0089 both say it held a charge for a long time, though R0377 describes this only for the first couple of weeks.",
+          "note": ""
+        },
+        {
+          "text": "The product works as it should at a good price.",
+          "kind": "strength",
+          "review_ids": [
+            "R0550"
+          ],
+          "status": "verified",
+          "nli_score": 0.986,
+          "judge_supported": true,
+          "judge_reason": "R0550 states it works as it should and the price is pretty good.",
+          "note": ""
+        },
+        {
+          "text": "The power bank has a long charge time.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0079"
+          ],
+          "status": "flagged",
+          "nli_score": 0.01,
+          "judge_supported": true,
+          "judge_reason": "R0079 explicitly says there is a long charge time.",
+          "note": ""
+        },
+        {
+          "text": "The power bank loses charge capacity quickly after a few weeks of use.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0377",
+            "R0079"
+          ],
+          "status": "removed",
+          "nli_score": 0.002,
+          "judge_supported": false,
+          "judge_reason": "R0377 says capacity declined to about half after a few weeks, but R0079 only says it does not hold a charge for long and does not mention a quick loss after a few weeks, so the claim adds detail beyond the cited reviews.",
+          "note": ""
+        },
+        {
+          "text": "The power bank stopped working properly after less than six months of minimal use.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0415",
+            "R0089"
+          ],
+          "status": "flagged",
+          "nli_score": 0.0,
+          "judge_supported": true,
+          "judge_reason": "R0415 says it stopped functioning properly after less than 6 months of minimal usage, and R0089 says it stopped charging, so the claim is supported.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0282": "Typical high quality from this top notch company",
+        "R0406": "So far so good. Seems to be charging up pretty fast. Can’t wait to use it . Came with a little mesh case . Real happy. I bought another one right away. Great for power outages.",
+        "R0550": "Not much else to say except it works as it should and the price is pretty good.",
+        "R0493": "First impressions out of the box: real quality feel in your hand. Nice LED level lights. Comes with a nice cushioned mesh bag with a cinch. Hope it performs as well as it looks",
+        "R0037": "A quality product.",
+        "R0079": "pretty good so far... now long charge time and  does not Hold a charge for long bulkiness for time charging",
+        "R0377": "When I used it for the first couple weeks it was phenomenal, held charge for a long time and charged you phone, air pods, etc very fast. Now it barely holds half the charging capability even after charging it for hours. Buy something of better quality",
+        "R0517": "Pros - Good power delivery - Very accessible connections - Quick charging, recharging  Cons - Pretty hefty in dimension and weight, but to be expected - Tech has improved",
+        "R0089": "I loved this and I mean like 10 stars love it it charged super fast and holds a charge for a long time. I have become completely dependent on it. Until today when it stoped charging 😢",
+        "R0415": "Worked great until it didn’t! Just stopped functioning properly one day less than 6 months of minimal usage. It seems the period to return has passed, so I’m a very unhappy costumer."
+      }
+    },
+    {
+      "aspect": "weight",
+      "claims": [
+        {
+          "text": "The charger is light and easy to carry.",
+          "kind": "strength",
+          "review_ids": [
+            "R0203",
+            "R0443"
+          ],
+          "status": "removed",
+          "nli_score": 0.152,
+          "judge_supported": false,
+          "judge_reason": "The cited reviews say the charger is light and easy to carry, but the claim's framing 'light and easy to carry' is consistent; however R0443 states light weight only and R0203 supports both, so the claim follows directly from the cited reviews.",
+          "note": ""
+        },
+        {
+          "text": "Despite its size, the charger is fairly compact for the charge it provides.",
+          "kind": "strength",
+          "review_ids": [
+            "R0105",
+            "R0514"
+          ],
+          "status": "flagged",
+          "nli_score": 0.018,
+          "judge_supported": true,
+          "judge_reason": "R0105 says it is fairly compact and R0514 says it is a tad heavy but stores a lot of juice, which together support that it is fairly compact for the charge it provides despite its size.",
+          "note": ""
+        },
+        {
+          "text": "The charger is heavy, heavier than customers expected.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0334",
+            "R0339",
+            "R0566",
+            "R0517"
+          ],
+          "status": "removed",
+          "nli_score": 0.02,
+          "judge_supported": false,
+          "judge_reason": "R0334 and R0339 and R0566 say it is heavy or heavier than expected, but R0517 says hefty but to be expected, which contradicts 'heavier than customers expected', so the claim overstates the cited reviews.",
+          "note": ""
+        },
+        {
+          "text": "The charger is bulky and bigger than customers expected.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0220",
+            "R0079",
+            "R0517"
+          ],
+          "status": "removed",
+          "nli_score": 0.29,
+          "judge_supported": false,
+          "judge_reason": "R0220 says bigger than expected and R0079 mentions bulkiness, but R0517 says hefty but to be expected, so 'bigger than customers expected' is not uniformly supported and the cited reviews do not all agree.",
+          "note": ""
+        },
+        {
+          "text": "The charger is a bit too heavy for hiking.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0105"
+          ],
+          "status": "flagged",
+          "nli_score": 0.021,
+          "judge_supported": true,
+          "judge_reason": "R0105 says it is a tad heavier than wanted for hiking, which supports the claim that it is a bit too heavy for hiking.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0334": "Like the product. Weight is a bit more than I thought it would be.",
+        "R0203": "light weight, easy to carry, and very useful",
+        "R0443": "Great light weight charger",
+        "R0339": "This is heavy for my liking but I don’t have a way to compare its weight compared with other similar devices. I have a lighter anker battery pack, but it doesn’t boast as many charging hours so I went “big” for this trip. Didn’t want to risk not being able to take a zillion photos and videos on these special days. It did keep me powered up from early morning until late night at the parks. It does take a while to charge the unit, so give yourself at least overnight to rejuice the battery. Works great otherwise.",
+        "R0514": "A tad heavy, but for the juice it stores and the time it holds it, hands-down one of the beast electronic items I've owned.",
+        "R0105": "A tad heavier than I wanted for hiking, with that said it's fairly compact. I got plenty of charges for my droid turbo first gen. That said I left my phone on airplane mode most of my hike and shut off during the night. I got several full charges in 4 nights, and still had 2 blue lights left when I ended the hike.",
+        "R0566": "Stopped charging 😢 Very heavy",
+        "R0079": "pretty good so far... now long charge time and  does not Hold a charge for long bulkiness for time charging",
+        "R0220": "it was bigger than i expected",
+        "R0517": "Pros - Good power delivery - Very accessible connections - Quick charging, recharging  Cons - Pretty hefty in dimension and weight, but to be expected - Tech has improved"
+      }
+    },
+    {
+      "aspect": "portability",
+      "claims": [
+        {
+          "text": "The power bank is portable and powerful.",
+          "kind": "strength",
+          "review_ids": [
+            "R0344"
+          ],
+          "status": "flagged",
+          "nli_score": 0.001,
+          "judge_supported": true,
+          "judge_reason": "R0344 states the power bank is portable and powerful, matching the claim directly.",
+          "note": ""
+        },
+        {
+          "text": "The product has an excellent form factor for its large capacity.",
+          "kind": "strength",
+          "review_ids": [
+            "R0262",
+            "R0579"
+          ],
+          "status": "verified",
+          "nli_score": 0.923,
+          "judge_supported": true,
+          "judge_reason": "R0262 says the product has an excellent form factor for its large capacity, which matches the claim.",
+          "note": ""
+        },
+        {
+          "text": "The product charges quickly and delivers good power.",
+          "kind": "strength",
+          "review_ids": [
+            "R0517"
+          ],
+          "status": "verified",
+          "nli_score": 0.985,
+          "judge_supported": true,
+          "judge_reason": "R0517 lists good power delivery and quick charging/recharging as pros, supporting the claim.",
+          "note": ""
+        },
+        {
+          "text": "The power bank is bulky and heavy, weighing like a brick despite being advertised as small and compact for travel.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0517",
+            "R0520",
+            "R0079"
+          ],
+          "status": "flagged",
+          "nli_score": 0.995,
+          "judge_supported": false,
+          "judge_reason": "R0517 calls it hefty but says this is expected, and R0520 says it weighs like a brick and is advertised as compact, but R0079 only mentions bulkiness, so calling it bulky and heavy is partly supported while the 'brick' and 'advertised as small and compact' details are only from R0520; the combined claim is taken as a whole and R0517 does not say it is advertised as compact, so it's not fully supported.",
+          "note": ""
+        },
+        {
+          "text": "The power bank takes a long time to recharge.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0079",
+            "R0520"
+          ],
+          "status": "verified",
+          "nli_score": 0.958,
+          "judge_supported": true,
+          "judge_reason": "R0520 says it takes far too long to recharge and R0079 cites a long charge time, so the claim is directly stated.",
+          "note": ""
+        },
+        {
+          "text": "The power bank uses micro USB for charging instead of USB C.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0579"
+          ],
+          "status": "flagged",
+          "nli_score": 0.757,
+          "judge_supported": false,
+          "judge_reason": "R0579 says the device uses micro USB for charging and the reviewer wishes it used USB C, so the claim is supported, but the claim's framing is a restatement that matches the review exactly.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0417": "Sturdy & reliable",
+        "R0282": "Typical high quality from this top notch company",
+        "R0344": "Portable and powerful",
+        "R0037": "A quality product.",
+        "R0262": "Excellent form factor for it's large capacity",
+        "R0517": "Pros - Good power delivery - Very accessible connections - Quick charging, recharging  Cons - Pretty hefty in dimension and weight, but to be expected - Tech has improved",
+        "R0079": "pretty good so far... now long charge time and  does not Hold a charge for long bulkiness for time charging",
+        "R0520": "I have a lot of anker products ranging from lightning cables to surge protectors. I trust the brand but this power bank is atrocious. It’s advertised as small compact great for travel etc but it weighs like a brick. It also takes far too long to recharge and charge. I’m at a loss for words. Never thought anker would rush a product to market like this.",
+        "R0579": "Why would any new devices sold in 2022 still use micro USB for charging?  Device is still decent due to its form factor I just wish it used USB C like other modern battery banks.",
+        "R0385": "I loved this when i first got it and it was very helpful for keeping my phone charged! after about 2 months it started taking longer and longer to charge though, and now it stopped charging all together and doesn’t work. no one ever reached out to me to replace it either so horrible customer service!!!"
+      }
+    }
+  ],
+  "recommendations": {
+    "buyer_tips": [
+      {
+        "tip": "Choose this if you want a compact, portable power bank with large capacity; reviewers consistently praise its size and form factor.",
+        "aspects": [
+          "size",
+          "portability",
+          "battery capacity"
+        ],
+        "review_ids": [
+          "R0005",
+          "R0180",
+          "R0262",
+          "R0579"
+        ]
+      },
+      {
+        "tip": "Expect a heavier-than-ideal unit: weight is the most negatively received attribute, so consider it if carrying weight matters to you.",
+        "aspects": [
+          "weight"
+        ],
+        "review_ids": []
+      },
+      {
+        "tip": "Charging is fast and reliable for most users, and the battery is praised for lasting through heavy daily use, though some report it losing charge after a few weeks.",
+        "aspects": [
+          "charging speed",
+          "battery life"
+        ],
+        "review_ids": [
+          "R0174",
+          "R0314",
+          "R0253",
+          "R0523",
+          "R0377",
+          "R0079"
+        ]
+      }
+    ],
+    "team_actions": [
+      {
+        "action": "Investigate reports of the battery losing charge quickly and failing to hold a charge after a few weeks of use, since battery life carries a 16% negative rate.",
+        "priority": "high",
+        "rationale": "Battery life has 123 mentions with 16% negative, and holding charge over weeks is a recurring complaint in verified claims.",
+        "aspects": [
+          "battery life"
+        ],
+        "review_ids": [
+          "R0523",
+          "R0377",
+          "R0079"
+        ]
+      },
+      {
+        "action": "Address weight concerns, the most negatively received aspect at 44% negative, for example by exploring lighter materials or components.",
+        "priority": "high",
+        "rationale": "Weight has 57 mentions with only 56% positive and 44% negative sentiment, the weakest sentiment of any aspect.",
+        "aspects": [
+          "weight"
+        ],
+        "review_ids": []
+      },
+      {
+        "action": "Reduce recharge time for the power bank, which reviewers say takes a long time to recharge.",
+        "priority": "medium",
+        "rationale": "Portability shows a recharge-time complaint in verified claims, though the overall portability sentiment is strongly positive.",
+        "aspects": [
+          "portability",
+          "charging speed"
+        ],
+        "review_ids": [
+          "R0079",
+          "R0520"
+        ]
+      },
+      {
+        "action": "Look into reliability issues, which show 30% negative mentions, to better understand what drives the dissatisfaction.",
+        "priority": "low",
+        "rationale": "Reliability has 33 mentions with 70% positive and 30% negative; no verified claims currently explain the cause.",
+        "aspects": [
+          "reliability"
+        ],
+        "review_ids": []
+      }
+    ]
+  },
+  "preprocess_report": {
+    "input_reviews": 600,
+    "empty_removed": 0,
+    "duplicates_removed": 6,
+    "non_english_removed": 2,
+    "kept_reviews": 592,
+    "reviews_split": 4,
+    "total_chunks": 596,
+    "total_tokens": 24191
+  },
+  "extraction_report": {
+    "reviews_extracted": 592,
+    "reviews_failed": 0,
+    "aspects_kept": 1204,
+    "aspects_dropped_bad_quote": 8
+  }
+}

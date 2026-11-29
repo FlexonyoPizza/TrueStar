@@ -1,0 +1,25 @@
+# Runtime dependencies for the TrueStar app (also used by Streamlit Community Cloud).
+# The extra index provides CPU-only PyTorch, which is much smaller than the
+# default CUDA build and is all the encoder models need.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+
+streamlit==1.67.0
+plotly==7.2.0
+pandas==3.1.1
+pyarrow==26.0.1
+numpy==2.5.5
+pydantic==2.14.4
+python-dotenv==1.2.4
+requests==2.34.2
+
+# Decoder LLMs
+anthropic==2.14.0
+ollama==0.6.3
+
+# Encoder models, vector database, clustering, language detection
+sentence-transformers==6.3.0
+transformers==5.24.1
+chromadb==1.5.9
+scikit-learn==1.9.1
+langdetect==1.0.9

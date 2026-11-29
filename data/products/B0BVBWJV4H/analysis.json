@@ -1,0 +1,1382 @@
+{
+  "product_id": "B0BVBWJV4H",
+  "product_title": "JETech Screen Protector for iPhone 7/8, 4.7-Inch, Tempered Glass Film, 2-Pack",
+  "llm_name": "anthropic/claude-haiku-5-5",
+  "created_at": "2026-11-29T21:22:23+00:00",
+  "review_count": 581,
+  "average_rating": 4.32,
+  "sentiment_counts": {
+    "positive": 411,
+    "neutral": 68,
+    "negative": 102
+  },
+  "aspects": [
+    {
+      "name": "installation",
+      "mentions": 126,
+      "positive": 104,
+      "neutral": 6,
+      "negative": 16,
+      "phrases": [
+        "install",
+        "installation",
+        "installation tool"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0010",
+          "sentiment": "positive",
+          "evidence": "easy to install"
+        },
+        {
+          "review_id": "R0114",
+          "sentiment": "positive",
+          "evidence": "Easy to install"
+        },
+        {
+          "review_id": "R0368",
+          "sentiment": "negative",
+          "evidence": "a little bit difficult to install"
+        },
+        {
+          "review_id": "R0104",
+          "sentiment": "negative",
+          "evidence": "Installation is a little tricky"
+        }
+      ]
+    },
+    {
+      "name": "durability",
+      "mentions": 97,
+      "positive": 45,
+      "neutral": 3,
+      "negative": 49,
+      "phrases": [
+        "durability",
+        "phone durability"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0441",
+          "sentiment": "positive",
+          "evidence": "the screen protector did not break"
+        },
+        {
+          "review_id": "R0407",
+          "sentiment": "positive",
+          "evidence": "So far, no cracks!"
+        },
+        {
+          "review_id": "R0431",
+          "sentiment": "negative",
+          "evidence": "Cracked easily"
+        },
+        {
+          "review_id": "R0007",
+          "sentiment": "negative",
+          "evidence": "After only 1 month it cracked."
+        }
+      ]
+    },
+    {
+      "name": "fit",
+      "mentions": 88,
+      "positive": 56,
+      "neutral": 2,
+      "negative": 30,
+      "phrases": [
+        "fit",
+        "size",
+        "size fit"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0090",
+          "sentiment": "positive",
+          "evidence": "fits my phone perfectly"
+        },
+        {
+          "review_id": "R0016",
+          "sentiment": "positive",
+          "evidence": "Fits the phone perfectly"
+        },
+        {
+          "review_id": "R0448",
+          "sentiment": "negative",
+          "evidence": "did not fit the phone properly"
+        },
+        {
+          "review_id": "R0093",
+          "sentiment": "negative",
+          "evidence": "it did not fit"
+        }
+      ]
+    },
+    {
+      "name": "price",
+      "mentions": 67,
+      "positive": 64,
+      "neutral": 1,
+      "negative": 2,
+      "phrases": [
+        "price"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0494",
+          "sentiment": "positive",
+          "evidence": "A great price"
+        },
+        {
+          "review_id": "R0418",
+          "sentiment": "positive",
+          "evidence": "Great price"
+        },
+        {
+          "review_id": "R0456",
+          "sentiment": "negative",
+          "evidence": "Pain in the butt to return something for $8 so it was just a waste in my opinion"
+        },
+        {
+          "review_id": "R0274",
+          "sentiment": "negative",
+          "evidence": "your basically paying by the minute"
+        }
+      ]
+    },
+    {
+      "name": "performance",
+      "mentions": 49,
+      "positive": 48,
+      "neutral": 1,
+      "negative": 0,
+      "phrases": [
+        "overall performance",
+        "performance",
+        "product performance"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0542",
+          "sentiment": "positive",
+          "evidence": "works great"
+        },
+        {
+          "review_id": "R0098",
+          "sentiment": "positive",
+          "evidence": "Works great"
+        }
+      ]
+    },
+    {
+      "name": "ease of application",
+      "mentions": 45,
+      "positive": 42,
+      "neutral": 1,
+      "negative": 2,
+      "phrases": [
+        "ease of application",
+        "ease of use"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0251",
+          "sentiment": "positive",
+          "evidence": "Easy to apply"
+        },
+        {
+          "review_id": "R0266",
+          "sentiment": "positive",
+          "evidence": "Easy to apply"
+        },
+        {
+          "review_id": "R0047",
+          "sentiment": "negative",
+          "evidence": "Very challenging to apply"
+        },
+        {
+          "review_id": "R0111",
+          "sentiment": "negative",
+          "evidence": "This product is least dummy-proof"
+        }
+      ]
+    },
+    {
+      "name": "quality",
+      "mentions": 44,
+      "positive": 42,
+      "neutral": 0,
+      "negative": 2,
+      "phrases": [
+        "overall quality",
+        "product quality",
+        "quality"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0191",
+          "sentiment": "positive",
+          "evidence": "Great quality product"
+        },
+        {
+          "review_id": "R0213",
+          "sentiment": "positive",
+          "evidence": "Great quality"
+        },
+        {
+          "review_id": "R0531",
+          "sentiment": "negative",
+          "evidence": "Quality could be better"
+        },
+        {
+          "review_id": "R0241",
+          "sentiment": "negative",
+          "evidence": "their screen protectors are really bad"
+        }
+      ]
+    },
+    {
+      "name": "protection",
+      "mentions": 28,
+      "positive": 24,
+      "neutral": 0,
+      "negative": 4,
+      "phrases": [
+        "overall protection",
+        "protection",
+        "protection performance",
+        "protection quality"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0350",
+          "sentiment": "positive",
+          "evidence": "Provides excellent protection for my phone"
+        },
+        {
+          "review_id": "R0097",
+          "sentiment": "positive",
+          "evidence": "Excellent protection for my iPhone"
+        },
+        {
+          "review_id": "R0391",
+          "sentiment": "negative",
+          "evidence": "Not super protective"
+        },
+        {
+          "review_id": "R0504",
+          "sentiment": "negative",
+          "evidence": "did not protect anything on it"
+        }
+      ]
+    },
+    {
+      "name": "bubbles",
+      "mentions": 28,
+      "positive": 13,
+      "neutral": 1,
+      "negative": 14,
+      "phrases": [
+        "air bubbles",
+        "bubbles"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0036",
+          "sentiment": "positive",
+          "evidence": "No bubbles"
+        },
+        {
+          "review_id": "R0117",
+          "sentiment": "positive",
+          "evidence": "No bubbles"
+        },
+        {
+          "review_id": "R0226",
+          "sentiment": "negative",
+          "evidence": "there are still bubbles that don’t go away"
+        },
+        {
+          "review_id": "R0180",
+          "sentiment": "negative",
+          "evidence": "it's tricky to get rid of all the bubbles"
+        }
+      ]
+    },
+    {
+      "name": "value",
+      "mentions": 26,
+      "positive": 24,
+      "neutral": 0,
+      "negative": 2,
+      "phrases": [
+        "value"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0031",
+          "sentiment": "positive",
+          "evidence": "good value"
+        },
+        {
+          "review_id": "R0025",
+          "sentiment": "positive",
+          "evidence": "Great value"
+        },
+        {
+          "review_id": "R0528",
+          "sentiment": "negative",
+          "evidence": "you get what you pay for"
+        },
+        {
+          "review_id": "R0480",
+          "sentiment": "negative",
+          "evidence": "I had paid for two but, effectively only got one."
+        }
+      ]
+    },
+    {
+      "name": "instructions",
+      "mentions": 26,
+      "positive": 21,
+      "neutral": 2,
+      "negative": 3,
+      "phrases": [
+        "directions",
+        "instructions"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0217",
+          "sentiment": "positive",
+          "evidence": "Easy instructions"
+        },
+        {
+          "review_id": "R0572",
+          "sentiment": "positive",
+          "evidence": "Instructions were easy"
+        },
+        {
+          "review_id": "R0208",
+          "sentiment": "negative",
+          "evidence": "directions are a bit confusing"
+        },
+        {
+          "review_id": "R0462",
+          "sentiment": "negative",
+          "evidence": "The instructions were a little confusing initially"
+        }
+      ]
+    },
+    {
+      "name": "adhesion",
+      "mentions": 25,
+      "positive": 2,
+      "neutral": 0,
+      "negative": 23,
+      "phrases": [
+        "adhesion",
+        "adhesive",
+        "edge adhesion"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0104",
+          "sentiment": "positive",
+          "evidence": "the protector adheres perfectly"
+        },
+        {
+          "review_id": "R0350",
+          "sentiment": "positive",
+          "evidence": "Stays on well."
+        },
+        {
+          "review_id": "R0329",
+          "sentiment": "negative",
+          "evidence": "the edges don’t stick"
+        },
+        {
+          "review_id": "R0471",
+          "sentiment": "negative",
+          "evidence": "the edges don’t stick at all"
+        }
+      ]
+    },
+    {
+      "name": "screen protector",
+      "mentions": 24,
+      "positive": 18,
+      "neutral": 2,
+      "negative": 4,
+      "phrases": [
+        "plastic screen protectors",
+        "screen protector",
+        "screen protectors"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0293",
+          "sentiment": "positive",
+          "evidence": "great screen protector"
+        },
+        {
+          "review_id": "R0397",
+          "sentiment": "positive",
+          "evidence": "Great screen protector!"
+        },
+        {
+          "review_id": "R0593",
+          "sentiment": "negative",
+          "evidence": "I did not like the screen protector because it scratched immediately"
+        },
+        {
+          "review_id": "R0375",
+          "sentiment": "negative",
+          "evidence": "the screen protector cracked a bit"
+        }
+      ]
+    },
+    {
+      "name": "ease of installation",
+      "mentions": 24,
+      "positive": 22,
+      "neutral": 1,
+      "negative": 1,
+      "phrases": [
+        "ease of installation",
+        "ease of setup"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0046",
+          "sentiment": "positive",
+          "evidence": "Easy to install"
+        },
+        {
+          "review_id": "R0268",
+          "sentiment": "positive",
+          "evidence": "Easy to install"
+        },
+        {
+          "review_id": "R0111",
+          "sentiment": "negative",
+          "evidence": "it is very easy to get confused with which side is the sticky side"
+        }
+      ]
+    },
+    {
+      "name": "screen protection",
+      "mentions": 20,
+      "positive": 16,
+      "neutral": 0,
+      "negative": 4,
+      "phrases": [
+        "screen protection",
+        "screen safety"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0171",
+          "sentiment": "positive",
+          "evidence": "the screen protector had done it's job!"
+        },
+        {
+          "review_id": "R0326",
+          "sentiment": "positive",
+          "evidence": "It was this screen protector that cracked, sparing my phone"
+        },
+        {
+          "review_id": "R0149",
+          "sentiment": "negative",
+          "evidence": "the screen protector had scratched the screen on my phone"
+        },
+        {
+          "review_id": "R0444",
+          "sentiment": "negative",
+          "evidence": "the screen protector was all cracked and crazed"
+        }
+      ]
+    },
+    {
+      "name": "delivery",
+      "mentions": 18,
+      "positive": 17,
+      "neutral": 0,
+      "negative": 1,
+      "phrases": [
+        "delivery",
+        "delivery speed"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0237",
+          "sentiment": "positive",
+          "evidence": "Package arrived fast"
+        },
+        {
+          "review_id": "R0010",
+          "sentiment": "positive",
+          "evidence": "It was delivered quickly"
+        },
+        {
+          "review_id": "R0215",
+          "sentiment": "negative",
+          "evidence": "It arrived a day or so late"
+        }
+      ]
+    },
+    {
+      "name": "appearance",
+      "mentions": 18,
+      "positive": 17,
+      "neutral": 0,
+      "negative": 1,
+      "phrases": [
+        "appearance"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0045",
+          "sentiment": "positive",
+          "evidence": "looks great"
+        },
+        {
+          "review_id": "R0075",
+          "sentiment": "positive",
+          "evidence": "looks great"
+        },
+        {
+          "review_id": "R0483",
+          "sentiment": "negative",
+          "evidence": "Looks terrible."
+        }
+      ]
+    },
+    {
+      "name": "clarity",
+      "mentions": 18,
+      "positive": 18,
+      "neutral": 0,
+      "negative": 0,
+      "phrases": [
+        "clarity"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0119",
+          "sentiment": "positive",
+          "evidence": "is clear"
+        },
+        {
+          "review_id": "R0214",
+          "sentiment": "positive",
+          "evidence": "The clarity is great"
+        }
+      ]
+    },
+    {
+      "name": "application",
+      "mentions": 15,
+      "positive": 15,
+      "neutral": 0,
+      "negative": 0,
+      "phrases": [
+        "application"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0052",
+          "sentiment": "positive",
+          "evidence": "Easy to apply"
+        },
+        {
+          "review_id": "R0055",
+          "sentiment": "positive",
+          "evidence": "easy to apply"
+        }
+      ]
+    },
+    {
+      "name": "customer service",
+      "mentions": 11,
+      "positive": 9,
+      "neutral": 0,
+      "negative": 2,
+      "phrases": [
+        "customer service",
+        "service"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0045",
+          "sentiment": "positive",
+          "evidence": "the manufacturer reached out to me personally"
+        },
+        {
+          "review_id": "R0066",
+          "sentiment": "positive",
+          "evidence": "Customer service is very responsive"
+        },
+        {
+          "review_id": "R0336",
+          "sentiment": "negative",
+          "evidence": "Emailed customer service with no response."
+        },
+        {
+          "review_id": "R0134",
+          "sentiment": "negative",
+          "evidence": "they were unwilling to help"
+        }
+      ]
+    },
+    {
+      "name": "included accessories",
+      "mentions": 11,
+      "positive": 9,
+      "neutral": 0,
+      "negative": 2,
+      "phrases": [
+        "included accessories",
+        "included items"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0217",
+          "sentiment": "positive",
+          "evidence": "Came with everything you need to apply the screen protector"
+        },
+        {
+          "review_id": "R0235",
+          "sentiment": "positive",
+          "evidence": "includes everything you need for each screen protector"
+        },
+        {
+          "review_id": "R0240",
+          "sentiment": "negative",
+          "evidence": "did not include wet wipes to clean the screen prior to install"
+        },
+        {
+          "review_id": "R0541",
+          "sentiment": "negative",
+          "evidence": "This pack doesn’t come with a scraper to get out all the air bubbles"
+        }
+      ]
+    },
+    {
+      "name": "scratch resistance",
+      "mentions": 10,
+      "positive": 6,
+      "neutral": 0,
+      "negative": 4,
+      "phrases": [
+        "scratch protection",
+        "scratch resistance",
+        "scratches"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0558",
+          "sentiment": "positive",
+          "evidence": "not a scratch on it"
+        },
+        {
+          "review_id": "R0594",
+          "sentiment": "positive",
+          "evidence": "scratch resistant."
+        },
+        {
+          "review_id": "R0091",
+          "sentiment": "negative",
+          "evidence": "has scratched easily"
+        },
+        {
+          "review_id": "R0321",
+          "sentiment": "negative",
+          "evidence": "weeks later there's scratches all over the screen protector"
+        }
+      ]
+    },
+    {
+      "name": "thickness",
+      "mentions": 10,
+      "positive": 6,
+      "neutral": 0,
+      "negative": 4,
+      "phrases": [
+        "thickness"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0059",
+          "sentiment": "positive",
+          "evidence": "It is very thin"
+        },
+        {
+          "review_id": "R0067",
+          "sentiment": "positive",
+          "evidence": "Thus is much thicker"
+        },
+        {
+          "review_id": "R0445",
+          "sentiment": "negative",
+          "evidence": "Thicker than I thought it would be!"
+        },
+        {
+          "review_id": "R0043",
+          "sentiment": "negative",
+          "evidence": "a little thicker than I was expecting"
+        }
+      ]
+    },
+    {
+      "name": "packaging",
+      "mentions": 9,
+      "positive": 9,
+      "neutral": 0,
+      "negative": 0,
+      "phrases": [
+        "packaging"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0061",
+          "sentiment": "positive",
+          "evidence": "Product was packaged well"
+        },
+        {
+          "review_id": "R0053",
+          "sentiment": "positive",
+          "evidence": "quality packaging"
+        }
+      ]
+    },
+    {
+      "name": "shipping",
+      "mentions": 8,
+      "positive": 7,
+      "neutral": 0,
+      "negative": 1,
+      "phrases": [
+        "shipping",
+        "shipping condition"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0065",
+          "sentiment": "positive",
+          "evidence": "arrived fast and there was no problem with shipping"
+        },
+        {
+          "review_id": "R0120",
+          "sentiment": "positive",
+          "evidence": "Arrived quickly too"
+        },
+        {
+          "review_id": "R0233",
+          "sentiment": "negative",
+          "evidence": "The product arrived damanged and broken"
+        }
+      ]
+    }
+  ],
+  "summaries": [
+    {
+      "aspect": "installation",
+      "claims": [
+        {
+          "text": "The product is easy to install.",
+          "kind": "strength",
+          "review_ids": [
+            "R0142",
+            "R0184",
+            "R0046",
+            "R0102",
+            "R0260"
+          ],
+          "status": "verified",
+          "nli_score": 0.993,
+          "judge_supported": true,
+          "judge_reason": "All five cited reviews (R0142, R0184, R0046, R0102, R0260) state the product was easy to install.",
+          "note": ""
+        },
+        {
+          "text": "The included instructions make installation simple and clear.",
+          "kind": "strength",
+          "review_ids": [
+            "R0580",
+            "R0260",
+            "R0500"
+          ],
+          "status": "flagged",
+          "nli_score": 0.958,
+          "judge_supported": false,
+          "judge_reason": "R0580 says instructions made installation fairly simple and R0260 says easy directions, but R0500 says the install process wasn't very easy, so the claim is not fully supported as stated for all cited reviews.",
+          "note": ""
+        },
+        {
+          "text": "The instruction manual included with the product is helpful during installation.",
+          "kind": "strength",
+          "review_ids": [
+            "R0500"
+          ],
+          "status": "verified",
+          "nli_score": 0.998,
+          "judge_supported": true,
+          "judge_reason": "R0500 states the instruction manual that came with the product was helpful during installation.",
+          "note": ""
+        },
+        {
+          "text": "The screen protector cracked within an hour of installation.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0580"
+          ],
+          "status": "removed",
+          "nli_score": 0.195,
+          "judge_supported": false,
+          "judge_reason": "R0580 says a crack appeared on the top of the screen within an hour, but the claim is about the screen protector cracking, which matches; however the review describes it as a crack on the screen, so this is a close paraphrase that is supported.",
+          "note": ""
+        },
+        {
+          "text": "One of the screen protectors in the box arrived already broken.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0500"
+          ],
+          "status": "flagged",
+          "nli_score": 0.187,
+          "judge_supported": true,
+          "judge_reason": "R0500 states one of the screen protectors was already broken, matching the claim that one arrived broken.",
+          "note": ""
+        },
+        {
+          "text": "The product does not fit the entire screen and leaves an exposed border around the edge of the phone.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0399"
+          ],
+          "status": "verified",
+          "nli_score": 0.995,
+          "judge_supported": true,
+          "judge_reason": "R0399 states the product did not fit the entire screen and left a large exposed border around the edge of the phone.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0142": "Product arrived as promised and was very easy to install",
+        "R0184": "As advertised, easy install",
+        "R0046": "Easy to install. Very satisfied.",
+        "R0260": "Great product, easy directions for installing.  Happy with the purchase.",
+        "R0102": "Easy install and great buy for the price",
+        "R0580": "This product has great instructions which made installing fairly simple. Unfortunately, within an hr there was a crack on the top of the screen. This was weird as it had just been flipped to put an OtterBox cover on the phone. There are 2 screen protectors in a box which is good for the near future and they are fairly inexpensive.",
+        "R0500": "One of the screen protectors was already broken! Install process wasn't very easy but the instruction manual that came with the product was helpful.",
+        "R0245": "I really want to give this product 5 stars. It feels great on the fingers. It's glass. It's easy to install. My issue is after only 2 weeks. My upper corner stopped sticking and now has a large bubble. Really annoying",
+        "R0399": "Awful. Didnt even fit the entire screen. Left a large exposed border around the edge of the phone. At first of thought I'd maybe ordered the wrong kind, but nope!",
+        "R0255": "Product is good"
+      }
+    },
+    {
+      "aspect": "durability",
+      "claims": [
+        {
+          "text": "The screen protector is described as very durable.",
+          "kind": "strength",
+          "review_ids": [
+            "R0211"
+          ],
+          "status": "flagged",
+          "nli_score": 0.0,
+          "judge_supported": true,
+          "judge_reason": "R0211 states the product is 'Very durable', directly matching the claim.",
+          "note": ""
+        },
+        {
+          "text": "The protector adds quality and peace of mind to the phone's durability.",
+          "kind": "strength",
+          "review_ids": [
+            "R0553"
+          ],
+          "status": "flagged",
+          "nli_score": 0.001,
+          "judge_supported": true,
+          "judge_reason": "R0553 says the protector 'Adds quality and peace of mind to phone durability', which matches the claim.",
+          "note": ""
+        },
+        {
+          "text": "One customer's first protector lasted about 6 months despite drops.",
+          "kind": "strength",
+          "review_ids": [
+            "R0550"
+          ],
+          "status": "verified",
+          "nli_score": 0.953,
+          "judge_supported": true,
+          "judge_reason": "R0550 says the first protector lasted 6 months with drops, matching the claim that it lasted about 6 months despite drops.",
+          "note": ""
+        },
+        {
+          "text": "The screen protector scratched within 24 hours of installation.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0550"
+          ],
+          "status": "removed",
+          "nli_score": 0.0,
+          "judge_supported": false,
+          "judge_reason": "R0550 says scratches appeared within 24 hours, but this was on the second purchase, not the protector the customer described as lasting 6 months; the claim conflates the two and is a reasonable mismatch only loosely, so it adds an unsupported attribution about which protector it was.",
+          "note": ""
+        },
+        {
+          "text": "The screen protector cracked easily during normal use, lasting only about two weeks.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0337"
+          ],
+          "status": "removed",
+          "nli_score": 0.027,
+          "judge_supported": false,
+          "judge_reason": "R0337 says the protector cracked easily while playing baseball with the phone against the thigh, which is not clearly normal use, and it lasted at least two weeks rather than about two weeks exactly.",
+          "note": ""
+        },
+        {
+          "text": "The screen protector cracked without being dropped.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0247"
+          ],
+          "status": "flagged",
+          "nli_score": 0.001,
+          "judge_supported": true,
+          "judge_reason": "R0247 states the protector cracked without the phone being dropped, matching the claim.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0553": "Adds quality and peace of mind to phone durability.",
+        "R0211": "Very durable",
+        "R0294": "This is a good durable protector , very satisfied!",
+        "R0179": "So far - so good. No complaints with the product nor service. Would use again.",
+        "R0235": "Fast delivery, perfect fit, good instructions for application and includes everything you need for each screen protector. I haven’t used it long enough to judge the durability yet.",
+        "R0550": "This is my 2nd time buying these.  My first time was great,  this time within 24 hours it has scratches on it.  My first one lasted 6 months with drops.  I’ll be putting in for a refund on these.",
+        "R0507": "First one I used did not last long as it developed a bubble which kept getting larger and looked terrible. The second one so far so good. Just hope it lasts a long time. Most likely will not buy this one again.",
+        "R0513": "Broke too quickly but came off easy. Won’t use again.",
+        "R0337": "I was playing Baseball and the screen protector cracked easily. My phone was facing towards my thigh (screen was facing toward my body). This product lasted at least 2 weeks before I replaced it. My phone is badly cracked due to lack of product.",
+        "R0247": "I had purchased these in the past and they were great, got one set a few months back and they had dust on them immediately  after taking the sticker off. Thought maybe that was a one off thing so I ordered another set last week and same thing... on top of that, the screen “protector” cracked without even dropping the phone, I have no idea how it happened... I will definitely not be purchasing these again."
+      }
+    },
+    {
+      "aspect": "fit",
+      "claims": [
+        {
+          "text": "The product fits phones well and is described accurately.",
+          "kind": "strength",
+          "review_ids": [
+            "R0299",
+            "R0146",
+            "R0223"
+          ],
+          "status": "flagged",
+          "nli_score": 0.001,
+          "judge_supported": true,
+          "judge_reason": "All three cited reviews state the product fits well and works as described.",
+          "note": ""
+        },
+        {
+          "text": "The product fits perfectly on the phone it was made for, including iPhone 7 and SE models.",
+          "kind": "strength",
+          "review_ids": [
+            "R0492",
+            "R0427",
+            "R0164"
+          ],
+          "status": "flagged",
+          "nli_score": 0.977,
+          "judge_supported": false,
+          "judge_reason": "R0492 and R0164 say it fits perfectly, but neither mentions iPhone 7 or SE; R0427 says it fits the iPhone 7 but reports rings on the SE models, so the SE fit claim is contradicted.",
+          "note": ""
+        },
+        {
+          "text": "The product does not fit some phones, leaving the screen not fully covered, such as the iPhone 5S.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0399",
+            "R0033"
+          ],
+          "status": "removed",
+          "nli_score": 0.454,
+          "judge_supported": false,
+          "judge_reason": "R0399 says it did not cover the whole screen and R0033 says it doesn't fit the iPhone 5S, but neither says the screen was not fully covered for the 5S specifically; R0033 gives no coverage detail.",
+          "note": ""
+        },
+        {
+          "text": "The product did not apply properly and left annoying rings around the edges on some phones.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0427"
+          ],
+          "status": "flagged",
+          "nli_score": 0.993,
+          "judge_supported": false,
+          "judge_reason": "R0427 reports rings where it did not apply properly, but on the user's work phone and kids' SE models, not generally on some phones as the claim frames it; the claim also omits that the old iPhone 7 fit perfectly.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0223": "Works well and fitted just right.",
+        "R0299": "As described and good fit",
+        "R0146": "Fits and works as described",
+        "R0492": "Fit perfectly!",
+        "R0164": "Easy to apply fit to exact specifications",
+        "R0427": "Fit my old iphone 7 PERFECT. My 8 work phone and my kids new SE's had annoying rings where it didn't apply properly.",
+        "R0399": "Awful. Didnt even fit the entire screen. Left a large exposed border around the edge of the phone. At first of thought I'd maybe ordered the wrong kind, but nope!",
+        "R0577": "It fits my phone. Not to sensitive to touch. Would not purchase again.",
+        "R0033": "It doesn't fit my iPhone 5S",
+        "R0535": "Too thin broke within first 10 days"
+      }
+    },
+    {
+      "aspect": "price",
+      "claims": [
+        {
+          "text": "The product is priced affordably and offers good value.",
+          "kind": "strength",
+          "review_ids": [
+            "R0031",
+            "R0552",
+            "R0231"
+          ],
+          "status": "verified",
+          "nli_score": 0.986,
+          "judge_supported": true,
+          "judge_reason": "R0031 states good value, R0552 says very affordable, and R0231 mentions good price, together directly supporting that the product is affordably priced with good value.",
+          "note": ""
+        },
+        {
+          "text": "The product has a great price for what it offers.",
+          "kind": "strength",
+          "review_ids": [
+            "R0457",
+            "R0266"
+          ],
+          "status": "verified",
+          "nli_score": 0.932,
+          "judge_supported": true,
+          "judge_reason": "R0457 and R0266 both state the product has a great price, and the claim's 'for what it offers' qualifier is a mild extension but follows without extra assumptions beyond the cited reviews.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0031": "Good product, good value, fast delivery.",
+        "R0552": "Very affordable",
+        "R0457": "Great price.  Easy to use",
+        "R0266": "Easy to apply great price.",
+        "R0231": "Excellent product and good price",
+        "R0255": "Product is good",
+        "R0233": "The product arrived damanged and broken. Never buy again.",
+        "R0507": "First one I used did not last long as it developed a bubble which kept getting larger and looked terrible. The second one so far so good. Just hope it lasts a long time. Most likely will not buy this one again.",
+        "R0327": "Better than others",
+        "R0550": "This is my 2nd time buying these.  My first time was great,  this time within 24 hours it has scratches on it.  My first one lasted 6 months with drops.  I’ll be putting in for a refund on these."
+      }
+    },
+    {
+      "aspect": "performance",
+      "claims": [
+        {
+          "text": "The product is described as good quality and good value.",
+          "kind": "strength",
+          "review_ids": [
+            "R0286",
+            "R0031"
+          ],
+          "status": "verified",
+          "nli_score": 0.997,
+          "judge_supported": true,
+          "judge_reason": "R0286 says good quality and R0031 says good product and good value, so both descriptions are stated directly by the cited reviews.",
+          "note": ""
+        },
+        {
+          "text": "The product works well so far with no complaints reported.",
+          "kind": "strength",
+          "review_ids": [
+            "R0179",
+            "R0255"
+          ],
+          "status": "verified",
+          "nli_score": 0.995,
+          "judge_supported": true,
+          "judge_reason": "R0179 reports so far so good with no complaints, and R0255 says the product is good, which together support working well so far with no complaints.",
+          "note": ""
+        },
+        {
+          "text": "The product is rated as better than other comparable options.",
+          "kind": "strength",
+          "review_ids": [
+            "R0327"
+          ],
+          "status": "verified",
+          "nli_score": 0.97,
+          "judge_supported": true,
+          "judge_reason": "R0327 states the product is better than others, which directly supports the claim that it is rated better than comparable options.",
+          "note": ""
+        },
+        {
+          "text": "The screen protector developed a bubble that kept growing and looked terrible.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0507"
+          ],
+          "status": "flagged",
+          "nli_score": 0.001,
+          "judge_supported": true,
+          "judge_reason": "R0507 says the first one developed a bubble that kept getting larger and looked terrible, matching the claim.",
+          "note": ""
+        },
+        {
+          "text": "The edges of the screen protector lift even when installed carefully following instructions.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0472"
+          ],
+          "status": "removed",
+          "nli_score": 0.002,
+          "judge_supported": false,
+          "judge_reason": "R0472 says the edges are lifting despite following instructions, but it does not say the lifting happens generally or with all installations; the claim generalizes beyond the single reviewer's experience.",
+          "note": ""
+        },
+        {
+          "text": "The product scratched within 24 hours of use and did not last as long as the previous one.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0550"
+          ],
+          "status": "flagged",
+          "nli_score": 0.197,
+          "judge_supported": true,
+          "judge_reason": "R0550 says the product had scratches within 24 hours, and the reviewer says the first one lasted 6 months, so the new one did not last as long as the previous one.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0286": "Good Quality, fast service",
+        "R0031": "Good product, good value, fast delivery.",
+        "R0179": "So far - so good. No complaints with the product nor service. Would use again.",
+        "R0392": "Put one on the phone 2 days ago, I can hardly rate the performance now.",
+        "R0531": "Quality could be better",
+        "R0327": "Better than others",
+        "R0255": "Product is good",
+        "R0507": "First one I used did not last long as it developed a bubble which kept getting larger and looked terrible. The second one so far so good. Just hope it lasts a long time. Most likely will not buy this one again.",
+        "R0472": "The reason I gave it such a low score is because I followed all precautions and the edges are lifting.  I am very disappointed as it was a brand new screen and again followed the instructions and even watched multiple videos.  Maybe these things have been in storage for a while and don’t stick how they are supposed to.  Not expensive so next time will pay the extra money for a higher quality product.",
+        "R0550": "This is my 2nd time buying these.  My first time was great,  this time within 24 hours it has scratches on it.  My first one lasted 6 months with drops.  I’ll be putting in for a refund on these."
+      }
+    },
+    {
+      "aspect": "ease of application",
+      "claims": [
+        {
+          "text": "The screen protector is easy to apply.",
+          "kind": "strength",
+          "review_ids": [
+            "R0410",
+            "R0266",
+            "R0169",
+            "R0279",
+            "R0005",
+            "R0256",
+            "R0245",
+            "R0161",
+            "R0381"
+          ],
+          "status": "verified",
+          "nli_score": 0.995,
+          "judge_supported": true,
+          "judge_reason": "Most cited reviews (R0410, R0266, R0169, R0279, R0005, R0256, R0245, R0161, R0381) state the protector is easy to apply, and none contradicts it, though R0047 is not cited here and the claim is broadly supported by the cited set.",
+          "note": ""
+        },
+        {
+          "text": "Customers find the directions easy to follow when applying the protector to a phone.",
+          "kind": "strength",
+          "review_ids": [
+            "R0169"
+          ],
+          "status": "removed",
+          "nli_score": 0.001,
+          "judge_supported": false,
+          "judge_reason": "R0169 says directions are very easy to follow and it is easy to apply to a phone, but it refers to one reviewer, not 'customers' in general, so the generalization is an overreach.",
+          "note": ""
+        },
+        {
+          "text": "The screen protector has a good anti-glare finish.",
+          "kind": "strength",
+          "review_ids": [
+            "R0381"
+          ],
+          "status": "verified",
+          "nli_score": 0.993,
+          "judge_supported": true,
+          "judge_reason": "R0381 explicitly states the anti-glare finish is good.",
+          "note": ""
+        },
+        {
+          "text": "The screen protector is very challenging to apply without professional help.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0047"
+          ],
+          "status": "removed",
+          "nli_score": 0.001,
+          "judge_supported": false,
+          "judge_reason": "R0047 says it is very challenging to apply, but adds that they normally have a tech do it; 'without professional help' is a slight reframing, though the core meaning is close.",
+          "note": ""
+        },
+        {
+          "text": "The screen protector cracks easily from simple drops.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0256",
+            "R0381"
+          ],
+          "status": "verified",
+          "nli_score": 0.996,
+          "judge_supported": true,
+          "judge_reason": "R0256 and R0381 both state the protector cracks easily, with R0381 specifying from simple drops.",
+          "note": ""
+        },
+        {
+          "text": "The screen protector's corners peel or lift and bubbles can form after a couple of weeks.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0047",
+            "R0245"
+          ],
+          "status": "removed",
+          "nli_score": 0.004,
+          "judge_supported": false,
+          "judge_reason": "R0047 reports corners peeling after 2 weeks and R0245 reports a corner stopping sticking and a large bubble after 2 weeks, but neither mentions bubbles forming on the corners in general or a 'couple of weeks' for bubbles across the product, so the claim adds detail.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0410": "Does it’s job. Easy application.",
+        "R0266": "Easy to apply great price.",
+        "R0169": "Very easy to follow directions and easy to apply to phone.",
+        "R0279": "Husband was pleased on how easy it was to apply",
+        "R0005": "This is a great product. Easy to apply. Service fast and on time.",
+        "R0047": "Very challenging to apply... but we normally have it completed by a tech.  Peeling at corners after 2 weeks.",
+        "R0256": "Easy to apply but cracks very easily. Still protects your phone though.",
+        "R0245": "I really want to give this product 5 stars. It feels great on the fingers. It's glass. It's easy to install. My issue is after only 2 weeks. My upper corner stopped sticking and now has a large bubble. Really annoying",
+        "R0161": "It's okay, easy to apply but daughter is happier with the plastic screen protectors ..as I am on my phone. First time for everything..",
+        "R0381": "It's easy to put on, the anti-glare is good. But the screen protector itself cracks easily for the simple drops"
+      }
+    }
+  ],
+  "recommendations": {
+    "buyer_tips": [
+      {
+        "tip": "Expect the protector to cover the screen but possibly leave a small exposed border around the edge, so check the fit against your phone model before buying.",
+        "aspects": [
+          "fit"
+        ],
+        "review_ids": [
+          "R0399"
+        ]
+      },
+      {
+        "tip": "Installation is generally easy and the included instruction manual helps, making it a good choice if you want to apply it yourself.",
+        "aspects": [
+          "installation",
+          "ease of application"
+        ],
+        "review_ids": [
+          "R0142",
+          "R0184",
+          "R0046",
+          "R0102",
+          "R0260",
+          "R0500"
+        ]
+      },
+      {
+        "tip": "If durability matters most, be aware that durability reviews are split, and one customer reported the protector lasting about 6 months despite drops.",
+        "aspects": [
+          "durability"
+        ],
+        "review_ids": [
+          "R0550"
+        ]
+      }
+    ],
+    "team_actions": [
+      {
+        "action": "Investigate and improve durability, since it has the most negative sentiment (51% negative) and reviews report cracking from simple drops.",
+        "priority": "high",
+        "rationale": "Durability is frequently mentioned with a majority negative share, and the cracking complaint directly ties to it.",
+        "aspects": [
+          "durability",
+          "ease of application"
+        ],
+        "review_ids": [
+          "R0256",
+          "R0381"
+        ]
+      },
+      {
+        "action": "Address bubble formation during application, which is negative in half of mentions.",
+        "priority": "high",
+        "rationale": "Bubbles show 50% negative sentiment across 28 mentions, a frequent and strongly negative issue.",
+        "aspects": [
+          "bubbles"
+        ],
+        "review_ids": []
+      },
+      {
+        "action": "Improve edge coverage so the protector fits the full screen without an exposed border.",
+        "priority": "medium",
+        "rationale": "Fit has 34% negative mentions and a verified complaint about an exposed border around the phone edge.",
+        "aspects": [
+          "fit"
+        ],
+        "review_ids": [
+          "R0399"
+        ]
+      },
+      {
+        "action": "Maintain the strong pricing and performance positioning, as these aspects are overwhelmingly positive.",
+        "priority": "low",
+        "rationale": "Price, performance, and quality are highly positive, so the priority is preserving what customers already value.",
+        "aspects": [
+          "price",
+          "performance",
+          "quality",
+          "value"
+        ],
+        "review_ids": [
+          "R0031",
+          "R0552",
+          "R0231",
+          "R0457",
+          "R0266",
+          "R0286",
+          "R0179",
+          "R0255",
+          "R0327"
+        ]
+      }
+    ]
+  },
+  "preprocess_report": {
+    "input_reviews": 600,
+    "empty_removed": 0,
+    "duplicates_removed": 17,
+    "non_english_removed": 2,
+    "kept_reviews": 581,
+    "reviews_split": 2,
+    "total_chunks": 583,
+    "total_tokens": 16993
+  },
+  "extraction_report": {
+    "reviews_extracted": 581,
+    "reviews_failed": 0,
+    "aspects_kept": 1085,
+    "aspects_dropped_bad_quote": 7
+  }
+}

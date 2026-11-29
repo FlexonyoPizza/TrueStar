@@ -1,0 +1,22 @@
+# Secrets: never commit API keys
+.env
+.streamlit/secrets.toml
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Large raw downloads (rebuild with scripts/build_dataset.py).
+# The small sampled subset, reviews_subset.parquet, is committed.
+data/raw/*.jsonl
+
+# Local persistent ChromaDB folders
+chroma/
+*.chroma/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

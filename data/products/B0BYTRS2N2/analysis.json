@@ -1,0 +1,1506 @@
+{
+  "product_id": "B0BYTRS2N2",
+  "product_title": "iOttie Easy One Touch 4 Air Vent Universal Car Mount Phone Holder, For iPhone, Samsung, M…",
+  "llm_name": "anthropic/claude-haiku-5-5",
+  "created_at": "2026-11-29T21:24:09+00:00",
+  "review_count": 593,
+  "average_rating": 4.22,
+  "sentiment_counts": {
+    "positive": 400,
+    "neutral": 70,
+    "negative": 123
+  },
+  "aspects": [
+    {
+      "name": "grip",
+      "mentions": 114,
+      "positive": 95,
+      "neutral": 1,
+      "negative": 18,
+      "phrases": [
+        "grip",
+        "grip arms",
+        "grip mechanism",
+        "grip security",
+        "grip stability",
+        "grip strength",
+        "holding grip",
+        "phone grip"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0216",
+          "sentiment": "positive",
+          "evidence": "holds the phone very well"
+        },
+        {
+          "review_id": "R0100",
+          "sentiment": "positive",
+          "evidence": "Holds the phone well"
+        },
+        {
+          "review_id": "R0346",
+          "sentiment": "negative",
+          "evidence": "The part holding the phone is a bit loose"
+        },
+        {
+          "review_id": "R0464",
+          "sentiment": "negative",
+          "evidence": "The phone constantly falls out of the holder"
+        }
+      ]
+    },
+    {
+      "name": "suction",
+      "mentions": 59,
+      "positive": 38,
+      "neutral": 0,
+      "negative": 21,
+      "phrases": [
+        "suction",
+        "suction ability",
+        "suction grip",
+        "suction mount",
+        "suction pad",
+        "suction plate",
+        "suction power",
+        "suction system"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0479",
+          "sentiment": "positive",
+          "evidence": "Good suction"
+        },
+        {
+          "review_id": "R0489",
+          "sentiment": "positive",
+          "evidence": "Suction is great"
+        },
+        {
+          "review_id": "R0138",
+          "sentiment": "negative",
+          "evidence": "The suction does not even come close to the one I had previously"
+        },
+        {
+          "review_id": "R0172",
+          "sentiment": "negative",
+          "evidence": "the suction failed"
+        }
+      ]
+    },
+    {
+      "name": "stability",
+      "mentions": 50,
+      "positive": 31,
+      "neutral": 1,
+      "negative": 18,
+      "phrases": [
+        "holding stability",
+        "stability"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0186",
+          "sentiment": "positive",
+          "evidence": "it stays in place no matter how it bounces off road"
+        },
+        {
+          "review_id": "R0234",
+          "sentiment": "positive",
+          "evidence": "Stays put and doesnt wiggle around"
+        },
+        {
+          "review_id": "R0587",
+          "sentiment": "negative",
+          "evidence": "It does move quite a bit if not tightened up"
+        },
+        {
+          "review_id": "R0523",
+          "sentiment": "negative",
+          "evidence": "Keeps falling over"
+        }
+      ]
+    },
+    {
+      "name": "durability",
+      "mentions": 49,
+      "positive": 34,
+      "neutral": 3,
+      "negative": 12,
+      "phrases": [
+        "durability"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0582",
+          "sentiment": "positive",
+          "evidence": "looks like it can last a really long time"
+        },
+        {
+          "review_id": "R0108",
+          "sentiment": "positive",
+          "evidence": "has used it for months with no issues"
+        },
+        {
+          "review_id": "R0051",
+          "sentiment": "negative",
+          "evidence": "The very first one I purchased did fall after 2 years of use"
+        },
+        {
+          "review_id": "R0027",
+          "sentiment": "negative",
+          "evidence": "Had to replace 1 of them after a little over a year"
+        }
+      ]
+    },
+    {
+      "name": "ease of use",
+      "mentions": 48,
+      "positive": 46,
+      "neutral": 0,
+      "negative": 2,
+      "phrases": [
+        "ease of use"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0136",
+          "sentiment": "positive",
+          "evidence": "easy to use"
+        },
+        {
+          "review_id": "R0555",
+          "sentiment": "positive",
+          "evidence": "Easy to use"
+        },
+        {
+          "review_id": "R0257",
+          "sentiment": "negative",
+          "evidence": "Not as easy to use as past models"
+        },
+        {
+          "review_id": "R0102",
+          "sentiment": "negative",
+          "evidence": "too complicated"
+        }
+      ]
+    },
+    {
+      "name": "installation",
+      "mentions": 43,
+      "positive": 37,
+      "neutral": 1,
+      "negative": 5,
+      "phrases": [
+        "installation",
+        "installation system"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0346",
+          "sentiment": "positive",
+          "evidence": "Easy to install"
+        },
+        {
+          "review_id": "R0582",
+          "sentiment": "positive",
+          "evidence": "Easy to install"
+        },
+        {
+          "review_id": "R0534",
+          "sentiment": "negative",
+          "evidence": "which took a while to figure out how to install"
+        },
+        {
+          "review_id": "R0004",
+          "sentiment": "negative",
+          "evidence": "This mount is not intuitively obvious to install or use"
+        }
+      ]
+    },
+    {
+      "name": "adjustability",
+      "mentions": 41,
+      "positive": 37,
+      "neutral": 0,
+      "negative": 4,
+      "phrases": [
+        "adjustability",
+        "adjustment",
+        "adjustments"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0116",
+          "sentiment": "positive",
+          "evidence": "Plenty of adjustability"
+        },
+        {
+          "review_id": "R0182",
+          "sentiment": "positive",
+          "evidence": "I love the adjustability"
+        },
+        {
+          "review_id": "R0347",
+          "sentiment": "negative",
+          "evidence": "The support isn't adjustable"
+        },
+        {
+          "review_id": "R0093",
+          "sentiment": "negative",
+          "evidence": "She wanted more adjustment options"
+        }
+      ]
+    },
+    {
+      "name": "suction cup",
+      "mentions": 40,
+      "positive": 20,
+      "neutral": 0,
+      "negative": 20,
+      "phrases": [
+        "suction adhesion",
+        "suction adhesive",
+        "suction cup",
+        "suction cup adhesion",
+        "suction cup removal",
+        "suction cups"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0549",
+          "sentiment": "positive",
+          "evidence": "the suction cup never came off"
+        },
+        {
+          "review_id": "R0397",
+          "sentiment": "positive",
+          "evidence": "The suction cup holds firmly."
+        },
+        {
+          "review_id": "R0382",
+          "sentiment": "negative",
+          "evidence": "the Suction Cup adhesion leaves a bit to be desired"
+        },
+        {
+          "review_id": "R0107",
+          "sentiment": "negative",
+          "evidence": "the suction cup has lost it's suction"
+        }
+      ]
+    },
+    {
+      "name": "fit",
+      "mentions": 40,
+      "positive": 27,
+      "neutral": 1,
+      "negative": 12,
+      "phrases": [
+        "fit",
+        "size",
+        "size fit"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0541",
+          "sentiment": "positive",
+          "evidence": "fits perfectly fine"
+        },
+        {
+          "review_id": "R0067",
+          "sentiment": "positive",
+          "evidence": "phone fits perfect"
+        },
+        {
+          "review_id": "R0401",
+          "sentiment": "negative",
+          "evidence": "Did not fit properly on my dash board."
+        },
+        {
+          "review_id": "R0375",
+          "sentiment": "negative",
+          "evidence": "it is a bit big for my dash"
+        }
+      ]
+    },
+    {
+      "name": "performance",
+      "mentions": 39,
+      "positive": 33,
+      "neutral": 3,
+      "negative": 3,
+      "phrases": [
+        "overall performance",
+        "performance"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0127",
+          "sentiment": "positive",
+          "evidence": "Works great"
+        },
+        {
+          "review_id": "R0522",
+          "sentiment": "positive",
+          "evidence": "Works great"
+        },
+        {
+          "review_id": "R0523",
+          "sentiment": "negative",
+          "evidence": "it DOESN’T WORK!!!!"
+        },
+        {
+          "review_id": "R0281",
+          "sentiment": "negative",
+          "evidence": "Didn't work for what was advertised."
+        }
+      ]
+    },
+    {
+      "name": "build quality",
+      "mentions": 37,
+      "positive": 26,
+      "neutral": 1,
+      "negative": 10,
+      "phrases": [
+        "build quality"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0177",
+          "sentiment": "positive",
+          "evidence": "Seems to be very good quality"
+        },
+        {
+          "review_id": "R0327",
+          "sentiment": "positive",
+          "evidence": "It is well made"
+        },
+        {
+          "review_id": "R0590",
+          "sentiment": "negative",
+          "evidence": "Cheap and poorly made."
+        },
+        {
+          "review_id": "R0594",
+          "sentiment": "negative",
+          "evidence": "The quality is not very good, it broke after a month of use"
+        }
+      ]
+    },
+    {
+      "name": "price",
+      "mentions": 34,
+      "positive": 21,
+      "neutral": 1,
+      "negative": 12,
+      "phrases": [
+        "price"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0300",
+          "sentiment": "positive",
+          "evidence": "great price"
+        },
+        {
+          "review_id": "R0388",
+          "sentiment": "positive",
+          "evidence": "super cheap"
+        },
+        {
+          "review_id": "R0540",
+          "sentiment": "negative",
+          "evidence": "quite expensive"
+        },
+        {
+          "review_id": "R0399",
+          "sentiment": "negative",
+          "evidence": "it now costs $25.00"
+        }
+      ]
+    },
+    {
+      "name": "adhesion",
+      "mentions": 33,
+      "positive": 19,
+      "neutral": 0,
+      "negative": 14,
+      "phrases": [
+        "adhesion",
+        "adhesion durability",
+        "base adhesion"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0237",
+          "sentiment": "positive",
+          "evidence": "It STICKS to the windshield"
+        },
+        {
+          "review_id": "R0028",
+          "sentiment": "positive",
+          "evidence": "Sticks well to windshield or dash."
+        },
+        {
+          "review_id": "R0506",
+          "sentiment": "negative",
+          "evidence": "Doesn't stick as well as it's supposed to on the dashboard"
+        },
+        {
+          "review_id": "R0436",
+          "sentiment": "negative",
+          "evidence": "it stopped sticking to the dashboard and even windshield glass"
+        }
+      ]
+    },
+    {
+      "name": "sturdiness",
+      "mentions": 31,
+      "positive": 30,
+      "neutral": 0,
+      "negative": 1,
+      "phrases": [
+        "sturdiness"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0060",
+          "sentiment": "positive",
+          "evidence": "very sturdy"
+        },
+        {
+          "review_id": "R0435",
+          "sentiment": "positive",
+          "evidence": "very sturdy"
+        },
+        {
+          "review_id": "R0584",
+          "sentiment": "negative",
+          "evidence": "Not very sturdy"
+        }
+      ]
+    },
+    {
+      "name": "phone holding",
+      "mentions": 28,
+      "positive": 24,
+      "neutral": 0,
+      "negative": 4,
+      "phrases": [
+        "phone hold",
+        "phone holding",
+        "phone holding part"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0373",
+          "sentiment": "positive",
+          "evidence": "Holds my phone really well"
+        },
+        {
+          "review_id": "R0451",
+          "sentiment": "positive",
+          "evidence": "Holds the phone"
+        },
+        {
+          "review_id": "R0199",
+          "sentiment": "negative",
+          "evidence": "the part that actually holds the phone is shoddy and prone to launching your phone at you"
+        },
+        {
+          "review_id": "R0413",
+          "sentiment": "negative",
+          "evidence": "as soon as I put my phone on it it fell"
+        }
+      ]
+    },
+    {
+      "name": "adhesive",
+      "mentions": 19,
+      "positive": 4,
+      "neutral": 0,
+      "negative": 15,
+      "phrases": [
+        "adhesive",
+        "adhesive pad",
+        "adhesive pads"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0133",
+          "sentiment": "positive",
+          "evidence": "Very strong adhesive"
+        },
+        {
+          "review_id": "R0232",
+          "sentiment": "positive",
+          "evidence": "The only thing that seemed to do their job was the sticky pad"
+        },
+        {
+          "review_id": "R0551",
+          "sentiment": "negative",
+          "evidence": "the adhesive sucks"
+        },
+        {
+          "review_id": "R0118",
+          "sentiment": "negative",
+          "evidence": "the adhesive that comes with it is crap"
+        }
+      ]
+    },
+    {
+      "name": "value",
+      "mentions": 16,
+      "positive": 13,
+      "neutral": 0,
+      "negative": 3,
+      "phrases": [
+        "value"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0511",
+          "sentiment": "positive",
+          "evidence": "Definitely worth the cost"
+        },
+        {
+          "review_id": "R0548",
+          "sentiment": "positive",
+          "evidence": "Excellent value"
+        },
+        {
+          "review_id": "R0188",
+          "sentiment": "negative",
+          "evidence": "Waste of money."
+        },
+        {
+          "review_id": "R0210",
+          "sentiment": "negative",
+          "evidence": "Waste of money."
+        }
+      ]
+    },
+    {
+      "name": "quality",
+      "mentions": 15,
+      "positive": 14,
+      "neutral": 0,
+      "negative": 1,
+      "phrases": [
+        "overall quality",
+        "product quality",
+        "quality"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0070",
+          "sentiment": "positive",
+          "evidence": "Very quality product"
+        },
+        {
+          "review_id": "R0578",
+          "sentiment": "positive",
+          "evidence": "Good quality"
+        },
+        {
+          "review_id": "R0019",
+          "sentiment": "negative",
+          "evidence": "it's lower quality than the predecessors"
+        }
+      ]
+    },
+    {
+      "name": "design",
+      "mentions": 14,
+      "positive": 12,
+      "neutral": 1,
+      "negative": 1,
+      "phrases": [
+        "design",
+        "overall design"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0121",
+          "sentiment": "positive",
+          "evidence": "Seems like a good design"
+        },
+        {
+          "review_id": "R0391",
+          "sentiment": "positive",
+          "evidence": "Good design and quality!"
+        },
+        {
+          "review_id": "R0338",
+          "sentiment": "negative",
+          "evidence": "Poor design"
+        }
+      ]
+    },
+    {
+      "name": "holding strength",
+      "mentions": 13,
+      "positive": 10,
+      "neutral": 0,
+      "negative": 3,
+      "phrases": [
+        "holding ability",
+        "holding strength",
+        "strength"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0152",
+          "sentiment": "positive",
+          "evidence": "it still holds it nice and tight"
+        },
+        {
+          "review_id": "R0004",
+          "sentiment": "positive",
+          "evidence": "holds it firmly in place"
+        },
+        {
+          "review_id": "R0117",
+          "sentiment": "negative",
+          "evidence": "it would not hold the phone mount, it kept falling off"
+        },
+        {
+          "review_id": "R0146",
+          "sentiment": "negative",
+          "evidence": "Doesn’t hold anything it falls off vents no matter what you do"
+        }
+      ]
+    },
+    {
+      "name": "mounting",
+      "mentions": 12,
+      "positive": 10,
+      "neutral": 0,
+      "negative": 2,
+      "phrases": [
+        "mount",
+        "mount base",
+        "mounting",
+        "mounting options",
+        "mounting system"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0113",
+          "sentiment": "positive",
+          "evidence": "This device is easy to mount"
+        },
+        {
+          "review_id": "R0579",
+          "sentiment": "positive",
+          "evidence": "Really like the options for mounting that this product provides"
+        },
+        {
+          "review_id": "R0392",
+          "sentiment": "negative",
+          "evidence": "It was difficult to mount and use."
+        },
+        {
+          "review_id": "R0032",
+          "sentiment": "negative",
+          "evidence": "The disc to mount it on stays, but the main part won’t."
+        }
+      ]
+    },
+    {
+      "name": "placement",
+      "mentions": 11,
+      "positive": 8,
+      "neutral": 0,
+      "negative": 3,
+      "phrases": [
+        "placement",
+        "placement flexibility",
+        "placement options"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0237",
+          "sentiment": "positive",
+          "evidence": "I can place it where it is easy to reach"
+        },
+        {
+          "review_id": "R0532",
+          "sentiment": "positive",
+          "evidence": "You could place it anywhere"
+        },
+        {
+          "review_id": "R0004",
+          "sentiment": "negative",
+          "evidence": "You are restricted a bit in where you can place the mount"
+        },
+        {
+          "review_id": "R0307",
+          "sentiment": "negative",
+          "evidence": "I could just find a spot that it can go where it isn't trying to stick to a textured surface"
+        }
+      ]
+    },
+    {
+      "name": "phone insertion",
+      "mentions": 10,
+      "positive": 9,
+      "neutral": 0,
+      "negative": 1,
+      "phrases": [
+        "phone insertion",
+        "phone insertion and removal",
+        "phone removal"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0463",
+          "sentiment": "positive",
+          "evidence": "Easy to place and remove the phone."
+        },
+        {
+          "review_id": "R0311",
+          "sentiment": "positive",
+          "evidence": "Easy to insert phone and remove"
+        },
+        {
+          "review_id": "R0462",
+          "sentiment": "negative",
+          "evidence": "it is a little harder to get my phone off of the mount"
+        }
+      ]
+    },
+    {
+      "name": "customer service",
+      "mentions": 10,
+      "positive": 6,
+      "neutral": 1,
+      "negative": 3,
+      "phrases": [
+        "customer service",
+        "customer support"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0297",
+          "sentiment": "positive",
+          "evidence": "Great customer service!"
+        },
+        {
+          "review_id": "R0017",
+          "sentiment": "positive",
+          "evidence": "I was impressed with the responsive customer service and guarantee given by this company"
+        },
+        {
+          "review_id": "R0130",
+          "sentiment": "negative",
+          "evidence": "not enough support"
+        },
+        {
+          "review_id": "R0403",
+          "sentiment": "negative",
+          "evidence": "NO PHONE NUMBER! ANYWHERE!"
+        }
+      ]
+    },
+    {
+      "name": "clamp",
+      "mentions": 10,
+      "positive": 6,
+      "neutral": 0,
+      "negative": 4,
+      "phrases": [
+        "clamp",
+        "clamp arms",
+        "clamp mechanism",
+        "clamping system",
+        "clamps",
+        "phone clamp",
+        "release clamps"
+      ],
+      "representative_reviews": [
+        {
+          "review_id": "R0333",
+          "sentiment": "positive",
+          "evidence": "great clamp feature"
+        },
+        {
+          "review_id": "R0463",
+          "sentiment": "positive",
+          "evidence": "Clamping system is strong enough to hold"
+        },
+        {
+          "review_id": "R0314",
+          "sentiment": "negative",
+          "evidence": "Evidently the clamps are losing their strength"
+        },
+        {
+          "review_id": "R0316",
+          "sentiment": "negative",
+          "evidence": "Clamp randomly broke while driving"
+        }
+      ]
+    }
+  ],
+  "summaries": [
+    {
+      "aspect": "grip",
+      "claims": [
+        {
+          "text": "The holder keeps a solid grip on the phone and does not budge.",
+          "kind": "strength",
+          "review_ids": [
+            "R0169",
+            "R0153"
+          ],
+          "status": "verified",
+          "nli_score": 0.993,
+          "judge_supported": true,
+          "judge_reason": "R0169 states it doesn't budge and maintains a solid grip, and R0153 says it hasn't popped out, consistent with the claim.",
+          "note": ""
+        },
+        {
+          "text": "The holder feels well made and good quality.",
+          "kind": "strength",
+          "review_ids": [
+            "R0177"
+          ],
+          "status": "verified",
+          "nli_score": 0.997,
+          "judge_supported": true,
+          "judge_reason": "R0177 says it seems to be very good quality and the reviewer is happy with it, matching the claim that it feels well made.",
+          "note": ""
+        },
+        {
+          "text": "The holder grips a large phone in a protective case without it popping out.",
+          "kind": "strength",
+          "review_ids": [
+            "R0153"
+          ],
+          "status": "verified",
+          "nli_score": 0.995,
+          "judge_supported": true,
+          "judge_reason": "R0153 says it fits a giant phone with a protective case and hasn't popped out of its grip.",
+          "note": ""
+        },
+        {
+          "text": "The tightening knobs slip under sweaty fingers because they are not rubber.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0078"
+          ],
+          "status": "verified",
+          "nli_score": 0.515,
+          "judge_supported": true,
+          "judge_reason": "R0078 says the knobs slip under sweaty fingers and the reviewer wishes they were rubber, so the causal framing is a fair reading of the review.",
+          "note": ""
+        },
+        {
+          "text": "The load trigger is overly sensitive, so the clamp can close before the phone is fully seated.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0044"
+          ],
+          "status": "flagged",
+          "nli_score": 0.001,
+          "judge_supported": true,
+          "judge_reason": "R0044 states the load trigger is very sensitive so the holder often clamps before the phone is completely seated.",
+          "note": ""
+        },
+        {
+          "text": "The sticky pad loses its stickiness after about a month or arrives barely sticky, causing the mount to fall off.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0447",
+            "R0117"
+          ],
+          "status": "removed",
+          "nli_score": 0.004,
+          "judge_supported": false,
+          "judge_reason": "R0447 says the sticky part did not stay after a month and R0117 says the pad was barely sticky and the mount kept falling off, but neither review says the pad arrives barely sticky as a general pattern beyond one defective unit, and the claim blends them into a broader assertion.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0169": "Well worth it. Doesn't budge and maintains its solid grip on S9+",
+        "R0078": "So far so good until you get sweaty fingers. The tightening nobs begin to slip in your fingertips. I wish they would have made them a rubber material. The product its self-feels good in your hands like a beautiful Samari sword crafted by a 90-year-old Japanese blacksmith working out of a garage of a family of 10.",
+        "R0177": "Best hands free holder I’ve purchased.  Seems to be very good quality and I’m very happy with it.",
+        "R0153": "This is a great upgrade from a previous model that I had. It actually fits my giant phone with the protective case and so far it hasn't popped out of its grip. I highly recommend this item, it greatly enhances my driving experience and allows me to keep my eyes up, looking out on the road instead of fumbling with a phone looking down.",
+        "R0318": "I love mine! Only complaint is that I wish it was one handed removal.",
+        "R0044": "Not as good as my original iOttie (someone stole it out of my truck).  This one holds my phone well (iPhone 6S), but the load trigger is very sensitive so there are many times where the holder clamps down before the phone is completely seated.  Additionally the release arms are more difficult to compress then my previous version - so getting the phone out can be a challenge at times.  The arm and leg adjustments are just as good and the dashboard seal works fine.  Just wish the load trigger was either adjustable or less sensitive.",
+        "R0538": "Lastly I have an iPhone max and trying to get me phone out of the grips wasn’t impossible but it wasn’t a fluid motion like I’d want it to be if I were going to grab it as I was exiting the car. Maybe if it had gripped better that gesture would be easier but since I couldn’t get it to stick, it doesn’t matter. The search for the perfect mount continues as I’m returning this one. I drove a 2019 jeep cherokee for reference.",
+        "R0447": "i like the adjustment and holding my phone, BUT the sticky part did not stay after a month",
+        "R0117": "I got one for my daughter and was so impressed I got one for myself. However the one I got was defective. The sticky pad was barely sticky and it would not hold the phone mount, it kept falling off. So disappointed.",
+        "R0432": "I liked the hold on the phone but this keeps slipping off the vent, even after many re-tightenings."
+      }
+    },
+    {
+      "aspect": "suction",
+      "claims": [
+        {
+          "text": "The suction holds firmly to the glass and has not lost grip over more than a month of use.",
+          "kind": "strength",
+          "review_ids": [
+            "R0359"
+          ],
+          "status": "verified",
+          "nli_score": 0.997,
+          "judge_supported": true,
+          "judge_reason": "R0359 says it has never lost suction from the glass in over a month, which matches the claim.",
+          "note": ""
+        },
+        {
+          "text": "The suction is described as good and the product functions well.",
+          "kind": "strength",
+          "review_ids": [
+            "R0479",
+            "R0571"
+          ],
+          "status": "verified",
+          "nli_score": 0.993,
+          "judge_supported": true,
+          "judge_reason": "R0479 calls the suction good and says it functions well, and R0571 says it has great suction, so the cited reviews support the claim.",
+          "note": ""
+        },
+        {
+          "text": "The suction cup holds well and does the job, though it can loosen on hot days if bumped.",
+          "kind": "strength",
+          "review_ids": [
+            "R0486"
+          ],
+          "status": "verified",
+          "nli_score": 0.988,
+          "judge_supported": true,
+          "judge_reason": "R0486 says it holds well, does the job, and the suction can loosen on hot days if bumped, matching the claim.",
+          "note": ""
+        },
+        {
+          "text": "The suction cup fails within months, losing its grip after about 4 months or 30 days of use.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0172",
+            "R0516",
+            "R0583"
+          ],
+          "status": "removed",
+          "nli_score": 0.004,
+          "judge_supported": false,
+          "judge_reason": "R0172 reports failure after 4 months and R0516 reports the cup falling off after 30 days, but R0583 describes the cup failing after 1 year, which contradicts the 'within months' framing and the claim's combined generalization is not fully stated by the cited reviews.",
+          "note": ""
+        },
+        {
+          "text": "Heat exposure in a sun-baked car weakens the adhesion so the suction no longer holds and the mount can flop over.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0188"
+          ],
+          "status": "flagged",
+          "nli_score": 0.004,
+          "judge_supported": true,
+          "judge_reason": "R0188 says sun exposure in a hot car made the adhesion stop the suction from working and the mount flopped over.",
+          "note": ""
+        },
+        {
+          "text": "Units can arrive used or defective, with a warped suction cup that will not stick.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0564"
+          ],
+          "status": "verified",
+          "nli_score": 0.988,
+          "judge_supported": true,
+          "judge_reason": "R0564 reports a used unit with a warped suction cup that won't stick, supporting the claim that units can arrive used or defective.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0479": "Good suction and functions well.",
+        "R0571": "It works great as expected! Has great suction also",
+        "R0486": "Great product. Holds well and does the job. Suction gets a little lose on hot days if you bump it but would definitely buy again",
+        "R0359": "It exceeded my expectations. Has never lost suction from the glass in over a month now.",
+        "R0583": "There are so many of these things out there. This one is a little more 💰 but worth it. The suction cup was failing after 1 year and they're sending me a new cup. I was going to by a new one but I figured it'd be wasteful. So... good job iOttie 👏🏽",
+        "R0564": "I was sent a used unit! The plastic piece is missing and the suction cup won't stick because it's all warped. I'm disappointed in the quality control and the hassle of having to return.",
+        "R0516": "Suction plate is useless. Had to buy 3m plates that did stick to the surface. After 30 days, the suction cup fell off. Now using super glue and gorilla tape to make it stick. :-( Think i should have ordered the newer model.",
+        "R0188": "Thought this was great at first, then it was left attached to my dashboard while I was at work. After being in the sun all day, the adhesion totally made the suction not even functional and I came back to the car to find it flopped over.  Waste of money. No point in having to reapply it every day: that’s going to be a legitimate pain in my arse.",
+        "R0172": "After using this mount for 4 months the suction failed. Even after following the cleaning instructions it does not work!",
+        "R0046": "Will not stayed secured, suction cup not working. Had the previous model for 2yrs no issue."
+      }
+    },
+    {
+      "aspect": "stability",
+      "claims": [
+        {
+          "text": "The mount is sturdy and holds phones securely once installed.",
+          "kind": "strength",
+          "review_ids": [
+            "R0358",
+            "R0517",
+            "R0060"
+          ],
+          "status": "flagged",
+          "nli_score": 0.071,
+          "judge_supported": true,
+          "judge_reason": "R0358, R0517, and R0060 all describe the mount as sturdy and holding phones, though R0358 does not explicitly mention phones and the claim's 'securely once installed' is a reasonable reading of R0060 and R0517.",
+          "note": ""
+        },
+        {
+          "text": "The mount stays in place and holds its position after adjustment.",
+          "kind": "strength",
+          "review_ids": [
+            "R0517",
+            "R0196"
+          ],
+          "status": "flagged",
+          "nli_score": 0.019,
+          "judge_supported": true,
+          "judge_reason": "R0517 says it stays wherever you put it after adjusting to any angle, and R0196 says it holds up well, which together support staying in place after adjustment.",
+          "note": ""
+        },
+        {
+          "text": "The mount has held up well after a year of use, with its spring arms still functioning.",
+          "kind": "strength",
+          "review_ids": [
+            "R0196"
+          ],
+          "status": "verified",
+          "nli_score": 0.998,
+          "judge_supported": true,
+          "judge_reason": "R0196 states it has been used for over a year, still works great, and its spring arms are still functioning after a year, matching the claim.",
+          "note": ""
+        },
+        {
+          "text": "The ball joint is weak and the mount droops down over time even after tightening.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0503"
+          ],
+          "status": "flagged",
+          "nli_score": 0.087,
+          "judge_supported": true,
+          "judge_reason": "R0503 states the ball joint is very weak, the mount droops down all the time even after the tightening mechanism is maxed out.",
+          "note": ""
+        },
+        {
+          "text": "The phone can move constantly and the mount may fall off in hot conditions.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0584"
+          ],
+          "status": "verified",
+          "nli_score": 0.733,
+          "judge_supported": true,
+          "judge_reason": "R0584 says the phone constantly moves and the mount falls off in heat, though 'may' softens it slightly, which is consistent with the review.",
+          "note": ""
+        },
+        {
+          "text": "The mount can lose its grip when the truck is unstable.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0559"
+          ],
+          "status": "removed",
+          "nli_score": 0.037,
+          "judge_supported": false,
+          "judge_reason": "R0559 says the mount stays attached with truck instability, which is the opposite of losing grip when the truck is unstable.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0358": "Sturdy and works great",
+        "R0196": "I've been using this for over a year and it is still working great. My truck does have a nice smooth surface to mount it to and it really sticks great. The spring arms are still functioning after a year and overall it seems to be holding up well.",
+        "R0517": "Very sturdy. Adjusts to any angle. Stays wherever you put it.",
+        "R0060": "No problems , very sturdy , holds my note 8 with a case , definitely recommend!",
+        "R0559": "Working well in truck. Staying attached with truck instability.",
+        "R0403": "And then I see there are LOTS of comments about how atrocious their customer service is. SO.. if you have no problems, it's a good product. If you have an issue, don't bother iOttie... you're just a pest! I've already put in to return the second ill-made one.",
+        "R0044": "Not as good as my original iOttie (someone stole it out of my truck).  This one holds my phone well (iPhone 6S), but the load trigger is very sensitive so there are many times where the holder clamps down before the phone is completely seated.  Additionally the release arms are more difficult to compress then my previous version - so getting the phone out can be a challenge at times.  The arm and leg adjustments are just as good and the dashboard seal works fine.  Just wish the load trigger was either adjustable or less sensitive.",
+        "R0427": "Seemed to be of average construction, biggest flaw for me is the two release levers on each side of the unit. They stuck out too far and wider than the phone for my liking especially when using my phone in landscape mode configuration for use as a GPS. Returned for another manufacture's model",
+        "R0503": "I have been using these for years. This newest model is very weak at the ball joint. The tightening mechanism can't go any further and it still droops down all the time. Will be returning and getting an older model if I can.",
+        "R0584": "Phone constantly moves. Falls off in heat . Not very sturdy"
+      }
+    },
+    {
+      "aspect": "durability",
+      "claims": [
+        {
+          "text": "The mount has held up well for over a year of use, with its spring arms still functioning.",
+          "kind": "strength",
+          "review_ids": [
+            "R0196"
+          ],
+          "status": "verified",
+          "nli_score": 0.997,
+          "judge_supported": true,
+          "judge_reason": "R0196 states it has been used over a year, still works great, spring arms still function, and it holds up well.",
+          "note": ""
+        },
+        {
+          "text": "The suction cups last a long time and the construction is heavy duty, with one buyer on their third unit over five years.",
+          "kind": "strength",
+          "review_ids": [
+            "R0356"
+          ],
+          "status": "flagged",
+          "nli_score": 0.001,
+          "judge_supported": true,
+          "judge_reason": "R0356 describes a third unit in 5 years, long lasting suction cups, and heavy duty construction, matching the claim.",
+          "note": ""
+        },
+        {
+          "text": "The mount holds up to rough terrain, lasting two to three years for one owner who drives on rough roads.",
+          "kind": "strength",
+          "review_ids": [
+            "R0542"
+          ],
+          "status": "flagged",
+          "nli_score": 0.894,
+          "judge_supported": false,
+          "judge_reason": "R0542 says the first one lasted 2 to 3 years for an owner driving rough terrain, but it does not say the mount holds up to rough terrain as a general product trait; the claim also overstates by framing it as current holding up, though the 2-3 year detail is present.",
+          "note": ""
+        },
+        {
+          "text": "The mount broke after only a month of use.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0594"
+          ],
+          "status": "flagged",
+          "nli_score": 0.487,
+          "judge_supported": true,
+          "judge_reason": "R0594 states the product broke after a month of use.",
+          "note": ""
+        },
+        {
+          "text": "The sticky pad on the arm fails to hold when the car heats up, and the arm falls off the dash mount.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0173",
+            "R0117"
+          ],
+          "status": "removed",
+          "nli_score": 0.002,
+          "judge_supported": false,
+          "judge_reason": "R0173 describes the arm's sticky pad failing when the car heats up with the dash mount fine, and R0117 describes a defective pad falling off; neither says the arm falls off the dash mount, and the claim conflicts with R0173's statement that the dash mount had no issue.",
+          "note": ""
+        },
+        {
+          "text": "The product fell apart and its suction would not re-attach after coming loose.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0298"
+          ],
+          "status": "verified",
+          "nli_score": 0.991,
+          "judge_supported": true,
+          "judge_reason": "R0298 says the product fell apart and would not stick or suction back on after coming loose.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0196": "I've been using this for over a year and it is still working great. My truck does have a nice smooth surface to mount it to and it really sticks great. The spring arms are still functioning after a year and overall it seems to be holding up well.",
+        "R0356": "This is my third Iottie in 5 years and it is still as good as the first one. I love the long lasting suction cups and heavy duty construction. Also, it is very easy to switch positions.",
+        "R0015": "Very durable, lots of adjustment punts,  secure hold. Currently using it for a note 4 with a case, but can be used for smaller or slightly wider devices too.",
+        "R0125": "Quality product.  No complaints here. highly recommend",
+        "R0542": "This is my second one. First one had it for 2 to 3 years and I drive in rough terrain so it takes a beating. I recommend.",
+        "R0403": "And then I see there are LOTS of comments about how atrocious their customer service is. SO.. if you have no problems, it's a good product. If you have an issue, don't bother iOttie... you're just a pest! I've already put in to return the second ill-made one.",
+        "R0594": "The quality is not very good, it broke after a month of use",
+        "R0173": "This item started out strong. The quality was excellent and installation was a breeze. After a few months the arm fails to adhere to the dash mount when the car heats up. So disappointing, as it was great when I first got it and I was encouraged. Of course it’s too late to return. Unlike others, no issue with the dash mount, just the sticky pad at the end of the arm.",
+        "R0117": "I got one for my daughter and was so impressed I got one for myself. However the one I got was defective. The sticky pad was barely sticky and it would not hold the phone mount, it kept falling off. So disappointed.",
+        "R0298": "Terrible quality. Fell apart and won’t stick/suction back on. Tried again and again to make it stick back on and it won’t."
+      }
+    },
+    {
+      "aspect": "ease of use",
+      "claims": [
+        {
+          "text": "The phone holder is easy to install and use for getting around town.",
+          "kind": "strength",
+          "review_ids": [
+            "R0404"
+          ],
+          "status": "flagged",
+          "nli_score": 0.0,
+          "judge_supported": true,
+          "judge_reason": "R0404 states the holder is easy to install and great to use getting around town, matching the claim directly.",
+          "note": ""
+        },
+        {
+          "text": "The holder is easy to use and holds the phone securely.",
+          "kind": "strength",
+          "review_ids": [
+            "R0499"
+          ],
+          "status": "verified",
+          "nli_score": 0.988,
+          "judge_supported": true,
+          "judge_reason": "R0499 says it is easy to use and holds the phone securely, directly matching the claim.",
+          "note": ""
+        },
+        {
+          "text": "The arm and leg adjustments work well and the dashboard seal works fine.",
+          "kind": "strength",
+          "review_ids": [
+            "R0044"
+          ],
+          "status": "flagged",
+          "nli_score": 0.002,
+          "judge_supported": true,
+          "judge_reason": "R0044 states the arm and leg adjustments are just as good and the dashboard seal works fine.",
+          "note": ""
+        },
+        {
+          "text": "The newer model is not as easy to use as past models.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0257"
+          ],
+          "status": "removed",
+          "nli_score": 0.038,
+          "judge_supported": false,
+          "judge_reason": "R0257 says the newer model is not as easy to use as past models but is more secure; the claim omits the security point, but the core meaning is the same, so this is a faithful summary of the cited review.",
+          "note": ""
+        },
+        {
+          "text": "The weight of the phone makes the holder droop, so the phone must be rotated back up after about ten minutes.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0428"
+          ],
+          "status": "flagged",
+          "nli_score": 0.006,
+          "judge_supported": true,
+          "judge_reason": "R0428 states the phone's weight makes the holder droop and the phone must be rotated back up after about ten minutes.",
+          "note": ""
+        },
+        {
+          "text": "The load trigger is very sensitive and often clamps down before the phone is completely seated, and the release arms are harder to compress than the previous version, making the phone difficult to remove.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0044"
+          ],
+          "status": "flagged",
+          "nli_score": 0.001,
+          "judge_supported": true,
+          "judge_reason": "R0044 reports the load trigger is very sensitive, clamping before the phone is seated, and the release arms are harder to compress than the previous version, making removal a challenge.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0404": "Easy to install and great to use to get around town",
+        "R0020": "Love how easy this is to use.",
+        "R0377": "Using it and happy with it. The only problem is the phone vibrates a lot while driving. No big deal but I \"watch\" (ie: glance every so often) JRE everyday on my drive home and its kind of annoying.",
+        "R0257": "Not as easy to use as past models, but more secure holding the phone.",
+        "R0499": "Easy to use.  Holds Phone securely. Resonable Price. Can't see how you would ever need anything more in a phone holder.  Good product.",
+        "R0403": "And then I see there are LOTS of comments about how atrocious their customer service is. SO.. if you have no problems, it's a good product. If you have an issue, don't bother iOttie... you're just a pest! I've already put in to return the second ill-made one.",
+        "R0594": "The quality is not very good, it broke after a month of use",
+        "R0428": "I loved the old version. We bought several for ourselves and recommended it to so many people. This new version is terrible due to one major flaw. The weight of the phone makes the holder droop. So after about ten minutes you have to rotate the phone back up to where you can see it. Had the tension screw been threaded the other way, or had the head on the left side, the weight of the phone would've secured the holder in its place. Paying engineers is vital. This is an obvious flaw any engineer would have caught straight away.",
+        "R0044": "Not as good as my original iOttie (someone stole it out of my truck).  This one holds my phone well (iPhone 6S), but the load trigger is very sensitive so there are many times where the holder clamps down before the phone is completely seated.  Additionally the release arms are more difficult to compress then my previous version - so getting the phone out can be a challenge at times.  The arm and leg adjustments are just as good and the dashboard seal works fine.  Just wish the load trigger was either adjustable or less sensitive.",
+        "R0101": "The product is fine.  But they will not let go.  Dozens of emails until you review their product.  I am only writing this little ditty to get them off my back.  This was a gift, so how do I know how to review a product I've not even seen.  My daughter, for whom the gift was purchased, says it's \"fine\".  So there's your review.  It's fine.  But I will never buy another product from this seller because of their harassment for a review.  Only buy from them if you have time for this nonsense.  Good product - yes.  But leave me alone. I'll review it if I feel like it. And, since it was a gift, I don't have much to say about it that would be of any validity.  And I'll never truly know how good (or bad) the product was as I won't buy one for myself because I don't want to be harassed for a review for the next 2 years.  That's it."
+      }
+    },
+    {
+      "aspect": "installation",
+      "claims": [
+        {
+          "text": "The product is easy to install.",
+          "kind": "strength",
+          "review_ids": [
+            "R0386",
+            "R0582",
+            "R0452",
+            "R0510",
+            "R0587"
+          ],
+          "status": "verified",
+          "nli_score": 0.996,
+          "judge_supported": true,
+          "judge_reason": "All five cited reviews (R0386, R0582, R0452, R0510, R0587) state the product is easy to install.",
+          "note": ""
+        },
+        {
+          "text": "Installation requires no problems and the dash pad is of good quality.",
+          "kind": "strength",
+          "review_ids": [
+            "R0054"
+          ],
+          "status": "verified",
+          "nli_score": 0.958,
+          "judge_supported": true,
+          "judge_reason": "R0054 says there were no problems with installation and that the included dash pad is of good quality.",
+          "note": ""
+        },
+        {
+          "text": "The product's installation was a breeze and its initial build quality was excellent.",
+          "kind": "strength",
+          "review_ids": [
+            "R0173"
+          ],
+          "status": "verified",
+          "nli_score": 0.997,
+          "judge_supported": true,
+          "judge_reason": "R0173 says installation was a breeze and the quality was excellent initially.",
+          "note": ""
+        },
+        {
+          "text": "The unit moves quite a bit if the mount is not tightened up.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0587"
+          ],
+          "status": "flagged",
+          "nli_score": 0.026,
+          "judge_supported": true,
+          "judge_reason": "R0587 states the unit moves quite a bit if not tightened up.",
+          "note": ""
+        },
+        {
+          "text": "The sticky pad at the end of the arm fails to adhere to the dash mount when the car heats up after a few months.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0173"
+          ],
+          "status": "flagged",
+          "nli_score": 0.032,
+          "judge_supported": true,
+          "judge_reason": "R0173 says after a few months the arm fails to adhere to the dash mount when the car heats up, specifically the sticky pad at the end of the arm.",
+          "note": ""
+        },
+        {
+          "text": "The CD slot securing part is too crude and seems likely to damage the car.",
+          "kind": "complaint",
+          "review_ids": [
+            "R0264"
+          ],
+          "status": "verified",
+          "nli_score": 0.994,
+          "judge_supported": true,
+          "judge_reason": "R0264 says the part securing it in the CD slot is too crude and seems likely to damage the car.",
+          "note": ""
+        }
+      ],
+      "evidence": {
+        "R0386": "easy to install. sturdy",
+        "R0582": "Easy to install and looks like it can last a really long time.",
+        "R0452": "Great product, easy to use and a breeze to install.",
+        "R0510": "This item was easy to install..",
+        "R0054": "It's doing its job perfectly and no problems with installation. The dash pad included with this is actually of good quality. Edit: I should note that I did have the iOttie easy one touch 2. I wasn't all too happy with the product and customer service did reach out to me but I had already thrown the matter to the back of my mind. This version is definitely much better and I'm glad with its improvements.",
+        "R0587": "Very easy to install. It does move quite a bit if not tightened up.",
+        "R0403": "And then I see there are LOTS of comments about how atrocious their customer service is. SO.. if you have no problems, it's a good product. If you have an issue, don't bother iOttie... you're just a pest! I've already put in to return the second ill-made one.",
+        "R0173": "This item started out strong. The quality was excellent and installation was a breeze. After a few months the arm fails to adhere to the dash mount when the car heats up. So disappointing, as it was great when I first got it and I was encouraged. Of course it’s too late to return. Unlike others, no issue with the dash mount, just the sticky pad at the end of the arm.",
+        "R0427": "Seemed to be of average construction, biggest flaw for me is the two release levers on each side of the unit. They stuck out too far and wider than the phone for my liking especially when using my phone in landscape mode configuration for use as a GPS. Returned for another manufacture's model",
+        "R0264": "Like the minimal build of the unit but found it too long for my use. Also the part secures it in the CD slot is too crude and seems likely to damage the car. Cannot use this."
+      }
+    }
+  ],
+  "recommendations": {
+    "buyer_tips": [
+      {
+        "tip": "Expect a secure hold on large phones, including ones in protective cases, since grip is the most-discussed aspect and is strongly positive.",
+        "aspects": [
+          "grip"
+        ],
+        "review_ids": [
+          "R0169",
+          "R0153",
+          "R0177"
+        ]
+      },
+      {
+        "tip": "If you plan to use it on a dashboard or windshield, check the suction cup on arrival; some units arrive warped or defective, and suction can loosen on hot days if bumped.",
+        "aspects": [
+          "suction",
+          "suction cup"
+        ],
+        "review_ids": [
+          "R0564",
+          "R0486"
+        ]
+      },
+      {
+        "tip": "Installation is generally quick and easy, so it suits people who want a simple setup without tools.",
+        "aspects": [
+          "installation",
+          "ease of use"
+        ],
+        "review_ids": [
+          "R0386",
+          "R0582",
+          "R0452",
+          "R0510",
+          "R0587",
+          "R0173"
+        ]
+      }
+    ],
+    "team_actions": [
+      {
+        "action": "Investigate and fix suction cup failures, which show a 50/50 positive-negative split and include warped or defective units that will not stick.",
+        "priority": "high",
+        "rationale": "The suction cup aspect is split evenly between praise and complaint, and verified claims report cups that will not stick or loosen in heat.",
+        "aspects": [
+          "suction cup",
+          "suction"
+        ],
+        "review_ids": [
+          "R0564",
+          "R0486"
+        ]
+      },
+      {
+        "action": "Improve stability and durability in hot conditions, where the mount can fall off, the phone can move, and reattachment can fail.",
+        "priority": "high",
+        "rationale": "Stability and suction each show 36% negative mentions, and durability has a 24% negative share with reported breakage.",
+        "aspects": [
+          "stability",
+          "durability",
+          "suction"
+        ],
+        "review_ids": [
+          "R0584",
+          "R0298"
+        ]
+      },
+      {
+        "action": "Replace the tightening knobs with rubber or a more slip-resistant material so they grip well under sweaty fingers.",
+        "priority": "medium",
+        "rationale": "A verified claim reports the knobs slip when hands are sweaty, a moderate issue within a strongly positive grip aspect.",
+        "aspects": [
+          "grip",
+          "adjustability"
+        ],
+        "review_ids": [
+          "R0078"
+        ]
+      },
+      {
+        "action": "Redesign the CD slot securing part so it is less crude and does not risk damaging the car.",
+        "priority": "low",
+        "rationale": "Only one verified claim raises this concern, and installation is otherwise strongly positive.",
+        "aspects": [
+          "installation",
+          "fit"
+        ],
+        "review_ids": [
+          "R0264"
+        ]
+      }
+    ]
+  },
+  "preprocess_report": {
+    "input_reviews": 600,
+    "empty_removed": 1,
+    "duplicates_removed": 3,
+    "non_english_removed": 3,
+    "kept_reviews": 593,
+    "reviews_split": 10,
+    "total_chunks": 604,
+    "total_tokens": 30032
+  },
+  "extraction_report": {
+    "reviews_extracted": 593,
+    "reviews_failed": 0,
+    "aspects_kept": 1258,
+    "aspects_dropped_bad_quote": 18
+  }
+}

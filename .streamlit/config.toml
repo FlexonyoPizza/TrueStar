@@ -1,0 +1,10 @@
+[theme]
+# Blue accent: red is reserved for "negative" in the charts.
+primaryColor = "#2a78d6"
+
+[server]
+# Uploaded CSVs larger than this (in MB) are rejected.
+maxUploadSize = 20
+
+[browser]
+gatherUsageStats = false

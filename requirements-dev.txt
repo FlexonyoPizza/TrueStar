@@ -1,0 +1,5 @@
+# Tests and evaluation (not needed to run or deploy the app).
+-r requirements.txt
+pytest==9.2.0
+vaderSentiment==3.3.2
+tabulate==0.10.0
