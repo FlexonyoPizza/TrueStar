@@ -6,7 +6,7 @@ pulls out aspect-level opinions such as battery, fit, durability or support. It
 writes summaries in which every claim cites the reviews behind it, and it
 checks each claim before showing it.
 
-**Live app:** https://YOUR-APP-NAME.streamlit.app <!-- replace after deploying (see "Deploying") -->
+**Live app:** https://truestargit-5fahsqjozvh29bulp2fudy.streamlit.app
 
 ## 1. Overview and main features
 
@@ -116,7 +116,7 @@ The pipeline stages, all in [truestar/pipeline.py](truestar/pipeline.py):
 Requires Python 3.11 or newer and a few GB of free disk space for the dependencies and models.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/truestar.git
+git clone https://github.com/FlexonyoPizza/truestar.git
 cd truestar
 python3.12 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
@@ -172,7 +172,7 @@ and asks for confirmation before spending credits.
 
 ## 4. Deployed application
 
-**https://YOUR-APP-NAME.streamlit.app** (replace with your link)
+**https://truestargit-5fahsqjozvh29bulp2fudy.streamlit.app**
 
 ### Deploying to Streamlit Community Cloud
 
