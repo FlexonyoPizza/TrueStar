@@ -170,22 +170,7 @@ deployed app can rebuild its ChromaDB index at startup without calling any
 model. Use `--limit 3` to try a few products first. The run prints an estimate
 and asks for confirmation before spending credits.
 
-## 4. Deployed application
-
-**https://truestargit-5fahsqjozvh29bulp2fudy.streamlit.app**
-
-### Deploying to Streamlit Community Cloud
-
-1. Push this repository to GitHub, including `data/products/`.
-2. At https://share.streamlit.io choose **Create app**, then select the
-   repository, branch `main`, and main file `app.py`.
-3. Under **Advanced settings**, pick Python 3.12 and paste the contents of
-   [.streamlit/secrets.toml.example](.streamlit/secrets.toml.example) with
-   your real key.
-4. Deploy. The first start installs CPU-only PyTorch and downloads the encoder
-   models, which takes a few minutes.
-
-## 5. Sample inputs and usage
+## 4. Sample inputs and usage
 
 **Preloaded products:** pick one in the sidebar, for example *Anker PowerCore
 10000 Portable Charger* or *iOttie Easy One Touch 4 car mount*. Then:
@@ -231,7 +216,7 @@ Human labels go in `evaluation/labels/`. The 300-review sheet
 level each. Fill in `gold_sentiment` and `gold_aspects`
 (e.g. `battery life:negative; screen:positive`).
 
-## 6. Known limitations
+## 5. Known limitations
 
 - **No temperature 0 on Claude.** The proposal planned greedy decoding.
   Current Claude models do not accept sampling parameters, so TrueStar relies
